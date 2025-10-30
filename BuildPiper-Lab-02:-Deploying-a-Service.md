@@ -27,7 +27,7 @@ Here, you can view:
 - Their **current version** and **deployment status**  
 - Icons for triggering **Build** or **Deploy** actions  
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/aef5771b-723b-4223-b63a-a045ca6ed55b" />
+![Dashboard](https://github.com/user-attachments/assets/aef5771b-723b-4223-b63a-a045ca6ed55b)
 
 💡 *Tip:* Hover over each icon to view what action it performs (Build, Deploy, Edit Config, etc.)
 
@@ -39,7 +39,7 @@ Click on the **Deploy Icon** beside your target service.
 
 This opens the **“Trigger a New Deployment”** window.
 
-<img width="900" height="425" alt="Deployment Screenshot" src="https://github.com/user-attachments/assets/d93d7b15-7ea5-4261-bf52-0c68229503ca" />
+![Trigger](https://github.com/user-attachments/assets/d93d7b15-7ea5-4261-bf52-0c68229503ca)
 
 Here’s what to fill:
 1. **Build Tag / Version:** Select the image tag you want to deploy.  
@@ -54,7 +54,7 @@ Here’s what to fill:
 
 Once triggered, the **Last Deployment Details** section shows real-time updates.
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/92aeb682-1d7c-4c15-9777-218b16d70a1e" />
+![Monitor](https://github.com/user-attachments/assets/92aeb682-1d7c-4c15-9777-218b16d70a1e)
 
 You can monitor:
 - **Current Status:** (e.g., *In Progress*, *Successful*, *Failed*)  
@@ -67,7 +67,7 @@ You can monitor:
 
 Click the **Deployment ID** to open the logs console.
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/ad79fd86-9686-49a2-a763-6b19b6781ed1" />
+![Logs](https://github.com/user-attachments/assets/ad79fd86-9686-49a2-a763-6b19b6781ed1)
 
 Here you’ll find:
 - Pod creation and scaling details  
@@ -86,7 +86,7 @@ This screen gives a cluster-level view (deployment donut + pod matrix) and lets 
 
 * Click **Monitor Icon** for view detailed monitoring:
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/3e44b07d-e58d-496f-bef2-0151ca1e96ee" />
+![Pods](https://github.com/user-attachments/assets/3e44b07d-e58d-496f-bef2-0151ca1e96ee)
 
 What to check here:
 - **Deployment ring / donut** — number of pods ready vs desired.  
@@ -94,7 +94,8 @@ What to check here:
 - **Deployment Conditions** (Available / Progressing) — green ✅ means deployment has minimum availability and rollout is OK.  
 - **Pods Status** tab — view individual pod CPU/memory, labels, and readiness conditions.
 
-*Pro tip:* Use this screen for a quick visual verification before declaring the deployment "done". If anything looks off (e.g., replica count mismatch or pod not ready), jump back to logs immediately.
+*Pro tip:* Use this screen for a quick visual verification before declaring the deployment "done". 
+If anything looks off (e.g., replica count mismatch or pod not ready), jump back to logs immediately.
 
 ---
 
@@ -102,11 +103,11 @@ What to check here:
 
 When click on monitoring icon this window will appear:
 
-<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/62c2d062-dba7-4f53-9dcc-3d3f7ac8cac6" />
+![Verify](https://github.com/user-attachments/assets/62c2d062-dba7-4f53-9dcc-3d3f7ac8cac6)
 
 .
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/8eef2787-22dd-4730-ad68-48b3e98c0b48" />
+![Verify2](https://github.com/user-attachments/assets/8eef2787-22dd-4730-ad68-48b3e98c0b48)
 
 Check:
 - All pods are in **Running** or **Ready** state  
@@ -130,4 +131,4 @@ Once all pods are running and BuildPiper shows a **green success status**, your 
 
 ---
 
-`Fantastic Team, We hope everyone has successfully completed the deployment of Backend-DB Service.
+`Fantastic Team, We hope everyone has successfully completed the deployment of Backend-DB Service.`
