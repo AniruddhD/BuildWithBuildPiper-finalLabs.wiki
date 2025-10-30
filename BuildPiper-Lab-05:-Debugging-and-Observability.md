@@ -15,9 +15,7 @@ This ensures you have complete visibility into your application lifecycle.
 
 1. Go to the **Manage Application** section.  
 2. Select the application you’ve deployed (for example, `team-a-frontend-app`).
-3. Under your environment (`dev`), click on the **Monitoring Icon** to access detailed deployment analytics.
-
-- Navigate back to the **Monitoring Icon** in the top-right panel.
+3. Navigate back to the **Monitoring Icon** in the top-right panel.
 - Here, BuildPiper provides analytics on:
   - Deployment performance
   - Auto-scaling behavior
@@ -41,8 +39,18 @@ This ensures you have complete visibility into your application lifecycle.
   - **Replication Status**
   - **Namespace** and **Deployment Time**
 
-* When the deployment shows **Success**, it means your MS (Microservice) is up and healthy.
+.
 
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/4bf281a4-01aa-46ba-99e2-005a5b59bc8c" />
+
+- The **Container Status** tab shows the overall Insights.
+- You can view:
+  - **Container Name**
+  - **Status (Running / Waiting / Terminated)**
+  - **Restart Count**
+  - **Last State Message**
+
+* When the deployment shows **Success**, it means your MS (Microservice) is up and healthy.
 ---
 
 ## Step 3: Inspect Pods Status
