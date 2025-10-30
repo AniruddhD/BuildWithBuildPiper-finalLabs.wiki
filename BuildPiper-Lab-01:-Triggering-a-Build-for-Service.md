@@ -26,8 +26,7 @@ You’ll typically see:
 - **Central view area** – displays the currently selected page or resource.  
 - **User profile section** – usually at the top right, where you can manage account preferences or sign out.
 
-
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/9e7f451a-dbc2-429e-b17e-d2a116f0009f" />
+![Dashboard](https://github.com/user-attachments/assets/9e7f451a-dbc2-429e-b17e-d2a116f0009f)
 
 ---
 
@@ -35,7 +34,7 @@ You’ll typically see:
 
 Once the “Trigger a new Build” window opens:
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/f3dd6159-4a12-4a72-815c-2d1518ef6648" />
+![Trigger](https://github.com/user-attachments/assets/f3dd6159-4a12-4a72-815c-2d1518ef6648)
 
 Perform the following:
 1. Select the **Branch Name** you want to build.
@@ -50,7 +49,7 @@ Perform the following:
 
 After triggering, scroll to **Last Build Details** to monitor progress.
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/9e83195e-907e-4fb9-812b-1701b4be20e8" />
+![Monitor](https://github.com/user-attachments/assets/9e83195e-907e-4fb9-812b-1701b4be20e8)
 
 - Click on the **Build #** link to open the console log view.
 - Watch for the **SUCCESS** or **FAILED** status in the build summary.
@@ -61,7 +60,7 @@ After triggering, scroll to **Last Build Details** to monitor progress.
 
 Click the Build Number to open the **Build Logs** window.
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/5d06674c-13cd-4d9e-ab45-3e16788dfd82" />
+![Logs](https://github.com/user-attachments/assets/5d06674c-13cd-4d9e-ab45-3e16788dfd82)
 
 Here you can:
 - View each build step (✅ Workspace Cleanup, ✅ Clone Repo, ✅ Build Image, ✅ Push Image)
