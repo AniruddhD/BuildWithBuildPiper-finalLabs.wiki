@@ -130,6 +130,4 @@ Once all pods are running and BuildPiper shows a **green success status**, your 
 
 ---
 
-***
-
 `Fantastic Team, We hope everyone has successfully completed the deployment of Backend-DB Service.
