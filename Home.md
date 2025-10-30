@@ -19,6 +19,7 @@
 
 <img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/c71fdaec-ea74-4370-a043-441b88a65b73" />
 
+![Homepage](https://github.com/user-attachments/assets/c71fdaec-ea74-4370-a043-441b88a65b73)
 
 ## Next Steps
 
