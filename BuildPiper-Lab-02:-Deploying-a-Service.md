@@ -43,9 +43,8 @@ This opens the **“Trigger a New Deployment”** window.
 
 Here’s what to fill:
 1. **Build Tag / Version:** Select the image tag you want to deploy.  
-2. **Environment:** Confirm the correct target environment.  
-3. **Deployment Type:** Choose *Rolling Update* or *Recreate* based on your strategy.  
-4. Click **Deploy Now** to trigger deployment.
+2. **Environment:** Confirm the correct target environment.   
+3. Click **Deploy Now** to trigger deployment.
 
 💡 *Pro Tip:* Always verify that the image tag corresponds to a successful build from the previous lab.
 
