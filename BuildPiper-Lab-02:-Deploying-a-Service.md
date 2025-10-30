@@ -79,9 +79,26 @@ Here you’ll find:
 
 ---
 
-### **Step 5: Verify Deployment in Environment**
+### **Step 5: Open Monitoring (Quick Health Check)**
 
-Go back to your environment or Kubernetes dashboard to confirm pods are running.
+After logs look good, open the **Monitoring / Pod Status** view to confirm runtime health and pod readiness.  
+This screen gives a cluster-level view (deployment donut + pod matrix) and lets you quickly verify the rollout and pod metrics.
+
+<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/3e44b07d-e58d-496f-bef2-0151ca1e96ee" />
+
+What to check here:
+- **Deployment ring / donut** — number of pods ready vs desired.  
+- **Current Deployment** card — shows the active revision and success status.  
+- **Deployment Conditions** (Available / Progressing) — green ✅ means deployment has minimum availability and rollout is OK.  
+- **Pods Status** tab — view individual pod CPU/memory, labels, and readiness conditions.
+
+*Pro tip:* Use this screen for a quick visual verification before declaring the deployment "done". If anything looks off (e.g., replica count mismatch or pod not ready), jump back to logs immediately.
+
+---
+
+### **Step 6: Verify Deployment in Environment**
+
+When click on monitoring icon this window will appear:
 
 <img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/62c2d062-dba7-4f53-9dcc-3d3f7ac8cac6" />
 
