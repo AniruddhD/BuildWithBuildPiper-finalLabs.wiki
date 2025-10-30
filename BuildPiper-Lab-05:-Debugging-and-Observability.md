@@ -17,6 +17,15 @@ This ensures you have complete visibility into your application lifecycle.
 2. Select the application you’ve deployed (for example, `team-a-frontend-app`).
 3. Under your environment (`dev`), click on the **Monitoring Icon** to access detailed deployment analytics.
 
+- Navigate back to the **Monitoring Icon** in the top-right panel.
+- Here, BuildPiper provides analytics on:
+  - Deployment performance
+  - Auto-scaling behavior
+  - Resource utilization
+  - Failure events and trends
+
+> **Tip:** Use these insights to identify recurring issues or performance degradation across deployments.
+
 > **Pro Tip:** The Monitoring Dashboard gives you real-time insights into pod scheduling, container readiness, and rollout status — your one-stop observability center.
 
 ---
@@ -66,20 +75,7 @@ This ensures you have complete visibility into your application lifecycle.
 
 ---
 
-## Step 5: Deployment Analytics & Reporting
-
-- Navigate back to the **Monitoring Icon** in the top-right panel.
-- Here, BuildPiper provides analytics on:
-  - Deployment performance
-  - Auto-scaling behavior
-  - Resource utilization
-  - Failure events and trends
-
-> **Tip:** Use these insights to identify recurring issues or performance degradation across deployments.
-
----
-
-## Step 6: Summary
+## Step 5: Summary
 
 By the end of this lab, you should be able to:
 - Access and interpret **deployment and pod statuses**
