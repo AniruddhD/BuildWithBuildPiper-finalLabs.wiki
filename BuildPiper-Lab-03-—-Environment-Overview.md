@@ -6,7 +6,7 @@ You’ll learn how to navigate to the environment dashboard, monitor CPU & memor
 
 ## Step 1: Navigate to Environment Overview
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/a9f127a1-3f61-4785-8906-4054e3dba11c" />
+![Overview](https://github.com/user-attachments/assets/a9f127a1-3f61-4785-8906-4054e3dba11c)
 
 - From the **left sidebar**, go to  
   `Application → Environment Overview`.
@@ -34,7 +34,8 @@ You’ll learn how to navigate to the environment dashboard, monitor CPU & memor
 Once you click on `dev`, the **Environment Dashboard** opens up.  
 This dashboard provides visual insights into resource utilization.
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/d98244f0-b0bc-49e3-aeb6-0923cf32cee6" />
+![Dashboard](https://github.com/user-attachments/assets/d98244f0-b0bc-49e3-aeb6-0923cf32cee6)
+
 
 ### You can observe:
 - **CPU Utilization of Namespace**
@@ -57,31 +58,31 @@ These insights help you monitor which microservices are consuming more resources
 On the top navigation bar within the environment dashboard, you’ll see:
 - **Environment Dashboard** — overall utilization & metrics  
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/948ee360-c822-4973-8ef9-6a0bd4b773a7" />
+![Tabs](https://github.com/user-attachments/assets/948ee360-c822-4973-8ef9-6a0bd4b773a7)
 
 .
 
 - **Associated Services** — lists all services linked to this environment  
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/b24a5a3e-f242-4480-b64f-1f71690bab72" />
+![Services](https://github.com/user-attachments/assets/b24a5a3e-f242-4480-b64f-1f71690bab72)
 
 .
 
 - **Config Maps** — view environment-specific configurations  
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/96284138-f335-479f-9611-2acca77aef6d" />
+![Maps](https://github.com/user-attachments/assets/96284138-f335-479f-9611-2acca77aef6d)
 
 .
 
 - **Secrets** — manage credentials securely  
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/77e57234-4174-42df-b73e-0c3d0e13a355" />
+![Secrets](https://github.com/user-attachments/assets/77e57234-4174-42df-b73e-0c3d0e13a355)
 
 .
 
 - **Downtime Scheduler** — plan controlled downtime for maintenance  
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/660e95f8-5af4-4333-8b67-4fa1e1b1cd8e" />
+![Downtime](https://github.com/user-attachments/assets/660e95f8-5af4-4333-8b67-4fa1e1b1cd8e)
 
 .
 
