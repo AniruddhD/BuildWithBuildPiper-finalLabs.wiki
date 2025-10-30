@@ -84,6 +84,8 @@ Here you’ll find:
 After logs look good, open the **Monitoring / Pod Status** view to confirm runtime health and pod readiness.  
 This screen gives a cluster-level view (deployment donut + pod matrix) and lets you quickly verify the rollout and pod metrics.
 
+* Click **Monitor Icon** for view detailed monitoring:
+
 <img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/3e44b07d-e58d-496f-bef2-0151ca1e96ee" />
 
 What to check here:
