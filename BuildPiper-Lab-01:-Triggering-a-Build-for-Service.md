@@ -16,10 +16,16 @@ Make sure you have the following prerequisites ready:
 
 ## Step-by-Step: Trigger a New Build
 
-### **Step 1: Open the Service Build Details**
+### Step 1: Navigate to the Dashboard
 
-Navigate to:
-> **Application → Service Overview → Your Project → Application → ENV Build Details**
+When you open the application, you’ll land on the **main dashboard** — this is your central control panel where you can view system health, recent activities, and quick-access shortcuts.
+
+You’ll typically see:
+- **Top navigation bar** – includes menu items like *Home*, *Projects*, *Settings*, etc.  
+- **Left sidebar** – contains categorized sections such as *Resources*, *Services*, or *Monitoring*.  
+- **Central view area** – displays the currently selected page or resource.  
+- **User profile section** – usually at the top right, where you can manage account preferences or sign out.
+
 
 <img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/9e7f451a-dbc2-429e-b17e-d2a116f0009f" />
 
