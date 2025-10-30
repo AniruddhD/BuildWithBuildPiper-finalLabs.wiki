@@ -21,8 +21,6 @@ Make sure you have the following prerequisites ready:
 Navigate to:
 > **Application → Service Overview → Your Project → Application → ENV Build Details**
 
-![Step 1 - Build Details](./images/BuildPiper_Lab01_Step1.png)
-
 <img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/9e7f451a-dbc2-429e-b17e-d2a116f0009f" />
 
 ---
