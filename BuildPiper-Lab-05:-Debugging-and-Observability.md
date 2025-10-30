@@ -11,7 +11,7 @@ This ensures you have complete visibility into your application lifecycle.
 
 ## Step 1: Navigate to the Deployment Monitoring Dashboard
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/b8c4ddd9-dbe6-4118-854d-ccdbd016e95c" />
+![Dashboard](https://github.com/user-attachments/assets/b8c4ddd9-dbe6-4118-854d-ccdbd016e95c)
 
 1. Go to the **Manage Application** section.  
 2. Select the application you’ve deployed (for example, `team-a-frontend-app`).
@@ -30,7 +30,7 @@ This ensures you have complete visibility into your application lifecycle.
 
 ## Step 2: Analyze Deployment Status
 
-<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/e332105a-7a42-4cbe-8daf-d9b533727c89" />
+![Status](https://github.com/user-attachments/assets/e332105a-7a42-4cbe-8daf-d9b533727c89)
 
 - The **Deployment Status** tab shows the overall rollout summary.
 - You can view:
@@ -41,7 +41,7 @@ This ensures you have complete visibility into your application lifecycle.
 
 .
 
-<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/4bf281a4-01aa-46ba-99e2-005a5b59bc8c" />
+![Container](https://github.com/user-attachments/assets/4bf281a4-01aa-46ba-99e2-005a5b59bc8c)
 
 - The **Container Status** tab shows the overall Insights.
 - You can view:
@@ -55,7 +55,7 @@ This ensures you have complete visibility into your application lifecycle.
 
 ## Step 3: Inspect Pods Status
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/65420db5-1ef8-4019-b364-95e36d537229" />
+![Inspect](https://github.com/user-attachments/assets/65420db5-1ef8-4019-b364-95e36d537229)
 
 1. Switch to the **Pods Status** tab.
 2. Here, you can view detailed pod information such as:
@@ -68,9 +68,9 @@ This ensures you have complete visibility into your application lifecycle.
 
 ---
 
-## 🧾 Step 4: View and Analyze Logs
+## Step 4: View and Analyze Logs
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/783f48ec-d06d-4e85-908f-4905a8b0cd5c" />
+![Logs](https://github.com/user-attachments/assets/783f48ec-d06d-4e85-908f-4905a8b0cd5c)
 
 - Click on the **Logs** tab within the Pod details view.
 - This displays container logs directly from the Kubernetes layer.
