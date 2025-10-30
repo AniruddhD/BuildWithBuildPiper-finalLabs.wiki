@@ -66,6 +66,29 @@ This ensures you have complete visibility into your application lifecycle.
 
 > **Observation:** If a pod fails, check which condition is False — it usually points to configuration or image issues.
 
+### Pod Events
+
+![Events](https://github.com/user-attachments/assets/973088da-eb34-41b1-930f-8640ed35de79)
+
+The **Events** tab displays real-time Kubernetes events related to this pod.  
+- You can review:
+  - **Warning or Failure messages**
+  - **Last occurrence timestamps**
+  - **Pod condition changes**
+
+> **Tip:** This helps identify deployment-related issues such as failed image pulls or crash loops.
+
+### Pod Containers
+![container](https://github.com/user-attachments/assets/8abaa708-29e4-436d-b825-7b9eadb3789c)
+
+- The **Containers** tab gives you deep visibility into what’s running inside your pod:
+  - **Container ID & Image**
+  - **Start time and state**
+  - **Mounted volumes**
+  - **Environment configurations**
+
+> **Insight:** Use this to confirm your container uses the expected image version and configuration mounts are correct.
+
 ---
 
 ## Step 4: View and Analyze Logs
@@ -90,7 +113,7 @@ By the end of this lab, you should be able to:
 - Retrieve and analyze **application logs**
 - Leverage **BuildPiper’s analytics** to make informed debugging decisions
 
-> “Monitor proactively, debug intelligently, and deploy confidently.” – Your future self, after mastering BuildPiper Debugging 😉
+> “Monitor proactively, debug intelligently, and deploy confidently.” – Your future self, after mastering BuildPiper Debugging.
 
 ---
 
@@ -100,4 +123,3 @@ You’ve successfully:
 - Monitored deployment rollout progress  
 - Analyzed pod readiness and performance  
 - Retrieved logs for debugging and validation  
-
