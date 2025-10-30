@@ -23,7 +23,7 @@ This ensures you have complete visibility into your application lifecycle.
 
 ## Step 2: Analyze Deployment Status
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/2531452b-8f40-4fc7-9dc5-613aa10d7b2a" />
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/e332105a-7a42-4cbe-8daf-d9b533727c89" />
 
 - The **Deployment Status** tab shows the overall rollout summary.
 - You can view:
