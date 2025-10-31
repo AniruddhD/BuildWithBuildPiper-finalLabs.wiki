@@ -39,7 +39,8 @@ Click on the **Deploy Icon** beside your target service.
 
 This opens the **“Trigger a New Deployment”** window.
 
-![Trigger](https://github.com/user-attachments/assets/d93d7b15-7ea5-4261-bf52-0c68229503ca)
+![Trigger](https://github.com/user-attachments/assets/72773d02-44dd-4d32-a2fe-ff2f162ada17)
+
 
 Here’s what to fill:
 1. **Build Tag / Version:** Select the image tag you want to deploy.  
@@ -54,7 +55,7 @@ Here’s what to fill:
 
 Once triggered, the **Last Deployment Details** section shows real-time updates.
 
-![Monitor](https://github.com/user-attachments/assets/92aeb682-1d7c-4c15-9777-218b16d70a1e)
+![Monitor](https://github.com/user-attachments/assets/7e1b4eb6-eba9-43fb-8deb-0a4997ad80ab)
 
 You can monitor:
 - **Current Status:** (e.g., *In Progress*, *Successful*, *Failed*)  
