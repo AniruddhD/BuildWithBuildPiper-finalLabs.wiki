@@ -16,6 +16,12 @@ Make sure you have the following prerequisites ready:
 
 ## Step-by-Step: Trigger a New Build
 
+![application](https://github.com/user-attachments/assets/fbc5481e-8000-4acb-a5be-baed40c0efb3)
+
+- ** first go to Application Menu **
+- ** Then select Service Overview **
+- ** Then select your service **
+
 ### Step 1: Navigate to the Dashboard
 
 When you open the application, you’ll land on the **main dashboard** — this is your central control panel where you can view system health, recent activities, and quick-access shortcuts.
