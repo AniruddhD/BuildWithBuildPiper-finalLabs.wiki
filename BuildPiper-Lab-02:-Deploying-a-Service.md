@@ -9,13 +9,10 @@ You’ll trigger a deployment, track progress, and verify if the pods are up and
 Before deploying, ensure:
 - ✅ You have access to the **BuildPiper Dashboard**  
 - ✅ A **build artifact** (image) is available from the previous lab  
-- ✅ The correct **environment** (e.g., `dev`, `qa`, or `prod`) is selected  
-- ✅ Kubernetes cluster connection is active and healthy  
 
 ---
 
 ## Step-by-Step: Deploy a Service
----
 
 ### **Step 1: Navigate to the Deployment Dashboard**
 
@@ -27,9 +24,9 @@ Here, you can view:
 - Their **current version** and **deployment status**  
 - Icons for triggering **Build** or **Deploy** actions  
 
-![Dashboard](https://github.com/user-attachments/assets/aef5771b-723b-4223-b63a-a045ca6ed55b)
-
 💡 *Tip:* Hover over each icon to view what action it performs (Build, Deploy, Edit Config, etc.)
+
+![Dashboard](https://github.com/user-attachments/assets/aef5771b-723b-4223-b63a-a045ca6ed55b)
 
 ---
 
@@ -39,9 +36,6 @@ Click on the **Deploy Icon** beside your target service.
 
 This opens the **“Trigger a New Deployment”** window.
 
-![Trigger](https://github.com/user-attachments/assets/72773d02-44dd-4d32-a2fe-ff2f162ada17)
-
-
 Here’s what to fill:
 1. **Build Tag / Version:** Select the image tag you want to deploy.  
 2. **Environment:** Confirm the correct target environment.   
@@ -49,26 +43,26 @@ Here’s what to fill:
 
 💡 *Pro Tip:* Always verify that the image tag corresponds to a successful build from the previous lab.
 
+![Trigger](https://github.com/user-attachments/assets/72773d02-44dd-4d32-a2fe-ff2f162ada17)
+
 ---
 
 ### **Step 3: Monitor Deployment Progress**
 
 Once triggered, the **Last Deployment Details** section shows real-time updates.
 
-![Monitor](https://github.com/user-attachments/assets/7e1b4eb6-eba9-43fb-8deb-0a4997ad80ab)
-
 You can monitor:
 - **Current Status:** (e.g., *In Progress*, *Successful*, *Failed*)  
 - **Deployment ID** — Click it to view logs.  
 - **Timestamp** of the last deployment.
+
+![Monitor](https://github.com/user-attachments/assets/7e1b4eb6-eba9-43fb-8deb-0a4997ad80ab)
 
 ---
 
 ### **Step 4: View Deployment Logs**
 
 Click the **Deployment ID** to open the logs console.
-
-![Logs](https://github.com/user-attachments/assets/ad79fd86-9686-49a2-a763-6b19b6781ed1)
 
 Here you’ll find:
 - Pod creation and scaling details  
@@ -77,6 +71,8 @@ Here you’ll find:
 - Any errors or warnings  
 
 ✅ Deployment is **successful** when all stages complete without errors.
+
+![Logs](https://github.com/user-attachments/assets/ad79fd86-9686-49a2-a763-6b19b6781ed1)
 
 ---
 
@@ -87,8 +83,6 @@ This screen gives a cluster-level view (deployment donut + pod matrix) and lets 
 
 * Click **Monitor Icon** for view detailed monitoring:
 
-![Pods](https://github.com/user-attachments/assets/3e44b07d-e58d-496f-bef2-0151ca1e96ee)
-
 What to check here:
 - **Deployment ring / donut** — number of pods ready vs desired.  
 - **Current Deployment** card — shows the active revision and success status.  
@@ -98,22 +92,25 @@ What to check here:
 *Pro tip:* Use this screen for a quick visual verification before declaring the deployment "done". 
 If anything looks off (e.g., replica count mismatch or pod not ready), jump back to logs immediately.
 
+![Pods](https://github.com/user-attachments/assets/3e44b07d-e58d-496f-bef2-0151ca1e96ee)
+
+
 ---
 
 ### **Step 6: Verify Deployment in Environment**
 
 When click on monitoring icon this window will appear:
 
+Check:
+- All pods are in **Running** or **Ready** state  
+- No CrashLoopBackOff or ImagePull errors  
+- Application endpoint is reachable  
+
 ![Verify](https://github.com/user-attachments/assets/62c2d062-dba7-4f53-9dcc-3d3f7ac8cac6)
 
 .
 
 ![Verify2](https://github.com/user-attachments/assets/8eef2787-22dd-4730-ad68-48b3e98c0b48)
-
-Check:
-- All pods are in **Running** or **Ready** state  
-- No CrashLoopBackOff or ImagePull errors  
-- Application endpoint is reachable  
 
 ---
 
