@@ -9,18 +9,17 @@ Make sure you have the following prerequisites ready:
 
 - ✅ Access to **BuildPiper Dashboard**
 - ✅ Correct **Project and Service permissions**
-- ✅ Configured **Git Repository**
-- ✅ Valid **Dockerfile path** defined in environment configuration
 
 ---
 
 ## Step-by-Step: Trigger a New Build
 
+- **first go to Application Menu**
+- **Then select Service Overview**
+- **Then select your service**
+
 ![application](https://github.com/user-attachments/assets/fbc5481e-8000-4acb-a5be-baed40c0efb3)
 
-- ** first go to Application Menu **
-- ** Then select Service Overview **
-- ** Then select your service **
 
 ### Step 1: Navigate to the Dashboard
 
@@ -40,8 +39,6 @@ You’ll typically see:
 
 Once the “Trigger a new Build” window opens:
 
-![Trigger](https://github.com/user-attachments/assets/f3dd6159-4a12-4a72-815c-2d1518ef6648)
-
 Perform the following:
 1. Select the **Branch Name** you want to build.
 2. Enter a **Tag Name** (optional).
@@ -49,16 +46,21 @@ Perform the following:
 
 *Tip:* If unsure, leave tag/branch fields default — BuildPiper auto-selects the latest configuration.
 
+
+![Trigger](https://github.com/user-attachments/assets/f3dd6159-4a12-4a72-815c-2d1518ef6648)
+
 ---
 
 ### **Step 3: Monitor Build Status**
 
 After triggering, scroll to **Last Build Details** to monitor progress.
 
-![Monitor](https://github.com/user-attachments/assets/9e83195e-907e-4fb9-812b-1701b4be20e8)
-
 - Click on the **Build #** link to open the console log view.
 - Watch for the **SUCCESS** or **FAILED** status in the build summary.
+
+
+![Monitor](https://github.com/user-attachments/assets/9e83195e-907e-4fb9-812b-1701b4be20e8)
+
 
 ---
 
@@ -66,12 +68,14 @@ After triggering, scroll to **Last Build Details** to monitor progress.
 
 Click the Build Number to open the **Build Logs** window.
 
-![Logs](https://github.com/user-attachments/assets/5d06674c-13cd-4d9e-ab45-3e16788dfd82)
-
 Here you can:
 - View each build step (✅ Workspace Cleanup, ✅ Clone Repo, ✅ Build Image, ✅ Push Image)
 - Check command outputs and Docker build stages
 - Confirm completion when all steps are green
+
+
+![Logs](https://github.com/user-attachments/assets/5d06674c-13cd-4d9e-ab45-3e16788dfd82)
+
 
 ---
 
