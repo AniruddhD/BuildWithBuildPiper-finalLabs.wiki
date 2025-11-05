@@ -6,8 +6,6 @@ You’ll learn how to navigate to the environment dashboard, monitor CPU & memor
 
 ## Step 1: Navigate to Environment Overview
 
-![Overview](https://github.com/user-attachments/assets/a9f127a1-3f61-4785-8906-4054e3dba11c)
-
 - From the **left sidebar**, go to  
   `Application → Environment Overview`.
 
@@ -19,6 +17,8 @@ You’ll learn how to navigate to the environment dashboard, monitor CPU & memor
   - **Vault Token & Sonar status**
   - **Associated Service**
   - **Registry details**
+
+![Overview](https://github.com/user-attachments/assets/a9f127a1-3f61-4785-8906-4054e3dba11c)
 
 ---
 
@@ -34,9 +34,6 @@ You’ll learn how to navigate to the environment dashboard, monitor CPU & memor
 Once you click on `dev`, the **Environment Dashboard** opens up.  
 This dashboard provides visual insights into resource utilization.
 
-![Dashboard](https://github.com/user-attachments/assets/d98244f0-b0bc-49e3-aeb6-0923cf32cee6)
-
-
 ### You can observe:
 - **CPU Utilization of Namespace**
   - Displays total allocated vs utilized CPU cores.
@@ -50,6 +47,8 @@ Below the charts, you’ll find:
 - **Top 3 Services with Highest Memory Utilization**
 
 These insights help you monitor which microservices are consuming more resources.
+
+![Dashboard](https://github.com/user-attachments/assets/d98244f0-b0bc-49e3-aeb6-0923cf32cee6)
 
 ---
 
