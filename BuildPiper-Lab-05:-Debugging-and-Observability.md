@@ -11,8 +11,6 @@ This ensures you have complete visibility into your application lifecycle.
 
 ## Step 1: Navigate to the Deployment Monitoring Dashboard
 
-![Dashboard](https://github.com/user-attachments/assets/b8c4ddd9-dbe6-4118-854d-ccdbd016e95c)
-
 1. Go to the **Manage Application** section.  
 2. Select the application you’ve deployed (for example, `team-a-frontend-app`).
 3. Navigate back to the **Monitoring Icon** in the top-right panel.
@@ -22,6 +20,8 @@ This ensures you have complete visibility into your application lifecycle.
   - Resource utilization
   - Failure events and trends
 
+![Dashboard](https://github.com/user-attachments/assets/b8c4ddd9-dbe6-4118-854d-ccdbd016e95c)
+
 > **Tip:** Use these insights to identify recurring issues or performance degradation across deployments.
 
 > **Pro Tip:** The Monitoring Dashboard gives you real-time insights into pod scheduling, container readiness, and rollout status — your one-stop observability center.
@@ -30,8 +30,6 @@ This ensures you have complete visibility into your application lifecycle.
 
 ## Step 2: Analyze Deployment Status
 
-![Status](https://github.com/user-attachments/assets/e332105a-7a42-4cbe-8daf-d9b533727c89)
-
 - The **Deployment Status** tab shows the overall rollout summary.
 - You can view:
   - **Pods Ready Count**
@@ -39,9 +37,9 @@ This ensures you have complete visibility into your application lifecycle.
   - **Replication Status**
   - **Namespace** and **Deployment Time**
 
-.
+![Status](https://github.com/user-attachments/assets/e332105a-7a42-4cbe-8daf-d9b533727c89)
 
-![Container](https://github.com/user-attachments/assets/4bf281a4-01aa-46ba-99e2-005a5b59bc8c)
+.
 
 - The **Container Status** tab shows the overall Insights.
 - You can view:
@@ -51,11 +49,13 @@ This ensures you have complete visibility into your application lifecycle.
   - **Last State Message**
 
 * When the deployment shows **Success**, it means your MS (Microservice) is up and healthy.
+
+![Container](https://github.com/user-attachments/assets/4bf281a4-01aa-46ba-99e2-005a5b59bc8c)
+
+
 ---
 
 ## Step 3: Inspect Pods Status
-
-![Inspect](https://github.com/user-attachments/assets/65420db5-1ef8-4019-b364-95e36d537229)
 
 1. Switch to the **Pods Status** tab.
 2. Here, you can view detailed pod information such as:
@@ -66,9 +66,10 @@ This ensures you have complete visibility into your application lifecycle.
 
 > **Observation:** If a pod fails, check which condition is False — it usually points to configuration or image issues.
 
-### Pod Events
+![Inspect](https://github.com/user-attachments/assets/65420db5-1ef8-4019-b364-95e36d537229)
 
-![Events](https://github.com/user-attachments/assets/973088da-eb34-41b1-930f-8640ed35de79)
+
+### Pod Events
 
 The **Events** tab displays real-time Kubernetes events related to this pod.  
 - You can review:
@@ -78,8 +79,10 @@ The **Events** tab displays real-time Kubernetes events related to this pod.
 
 > **Tip:** This helps identify deployment-related issues such as failed image pulls or crash loops.
 
+![Events](https://github.com/user-attachments/assets/973088da-eb34-41b1-930f-8640ed35de79)
+
+
 ### Pod Containers
-![container](https://github.com/user-attachments/assets/8abaa708-29e4-436d-b825-7b9eadb3789c)
 
 - The **Containers** tab gives you deep visibility into what’s running inside your pod:
   - **Container ID & Image**
@@ -89,11 +92,11 @@ The **Events** tab displays real-time Kubernetes events related to this pod.
 
 > **Insight:** Use this to confirm your container uses the expected image version and configuration mounts are correct.
 
+![container](https://github.com/user-attachments/assets/8abaa708-29e4-436d-b825-7b9eadb3789c)
+
 ---
 
 ## Step 4: View and Analyze Logs
-
-![Logs](https://github.com/user-attachments/assets/783f48ec-d06d-4e85-908f-4905a8b0cd5c)
 
 - Click on the **Logs** tab within the Pod details view.
 - This displays container logs directly from the Kubernetes layer.
@@ -103,6 +106,8 @@ The **Events** tab displays real-time Kubernetes events related to this pod.
   - Validate successful configuration loads
 
 > **Best Practice:** Always review logs after every deployment — it’s your first line of defense when debugging.
+
+![Logs](https://github.com/user-attachments/assets/783f48ec-d06d-4e85-908f-4905a8b0cd5c)
 
 ---
 
