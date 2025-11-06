@@ -17,7 +17,7 @@
 
 * After receiving your credentials, ensure you can log in to the BuildPiper Console. The Home page should look similar to this:
 
-![Homepage](https://github.com/user-attachments/assets/6e4e0d4f-76ae-4454-82ba-ace8db4309ed)
+![Homepage](https://github.com/user-attachments/assets/9b5ca483-c235-441e-9e0d-c1d8e8fd5e7d)
 
 
 ## Next Steps
