@@ -26,7 +26,7 @@ Here, you can view:
 
 💡 *Tip:* Hover over each icon to view what action it performs (Build, Deploy, Edit Config, etc.)
 
-![Dashboard](https://github.com/user-attachments/assets/aef5771b-723b-4223-b63a-a045ca6ed55b)
+![Dashboard](https://github.com/user-attachments/assets/bda36a7f-4dcb-45a4-98b5-0915d2ca0a7f)
 
 ---
 
@@ -56,7 +56,7 @@ You can monitor:
 - **Deployment ID** — Click it to view logs.  
 - **Timestamp** of the last deployment.
 
-![Monitor](https://github.com/user-attachments/assets/7e1b4eb6-eba9-43fb-8deb-0a4997ad80ab)
+![Monitor](https://github.com/user-attachments/assets/f7d75367-a317-4d01-94c1-3cac05c6f594)
 
 ---
 
@@ -72,7 +72,7 @@ Here you’ll find:
 
 ✅ Deployment is **successful** when all stages complete without errors.
 
-![Logs](https://github.com/user-attachments/assets/ad79fd86-9686-49a2-a763-6b19b6781ed1)
+![Logs](https://github.com/user-attachments/assets/ac0dafb5-c0e7-4a94-8880-265af706c354)
 
 ---
 
@@ -92,8 +92,7 @@ What to check here:
 *Pro tip:* Use this screen for a quick visual verification before declaring the deployment "done". 
 If anything looks off (e.g., replica count mismatch or pod not ready), jump back to logs immediately.
 
-![Pods](https://github.com/user-attachments/assets/3e44b07d-e58d-496f-bef2-0151ca1e96ee)
-
+![Pods](https://github.com/user-attachments/assets/b8d4f347-7995-492d-b2de-e917b8cb6f6b)
 
 ---
 
@@ -106,11 +105,11 @@ Check:
 - No CrashLoopBackOff or ImagePull errors  
 - Application endpoint is reachable  
 
-![Verify](https://github.com/user-attachments/assets/62c2d062-dba7-4f53-9dcc-3d3f7ac8cac6)
+![Verify](https://github.com/user-attachments/assets/5d61c633-e24a-4844-add9-1813494dabc1)
 
 .
 
-![Verify2](https://github.com/user-attachments/assets/8eef2787-22dd-4730-ad68-48b3e98c0b48)
+![Verify2](https://github.com/user-attachments/assets/91e177ea-97dd-4ac4-833b-825ae3e4fc81)
 
 ---
 
