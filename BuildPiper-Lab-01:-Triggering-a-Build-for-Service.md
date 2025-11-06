@@ -17,10 +17,10 @@ Make sure you have the following prerequisites ready:
 - **first go to Application Menu**
 - **Then select Service Overview**
 - **Then select your service**
+- **here you will see Build and Deploy status**
 
-![application](https://github.com/user-attachments/assets/fbc5481e-8000-4acb-a5be-baed40c0efb3)
-
-
+![application](https://github.com/user-attachments/assets/04fc991a-1827-41c4-a900-229fba6ba8f9)
+---
 ### Step 1: Navigate to the Dashboard
 
 When you open the application, you’ll land on the **main dashboard** — this is your central control panel where you can view system health, recent activities, and quick-access shortcuts.
@@ -31,7 +31,8 @@ You’ll typically see:
 - **Central view area** – displays the currently selected page or resource.  
 - **User profile section** – usually at the top right, where you can manage account preferences or sign out.
 
-![Dashboard](https://github.com/user-attachments/assets/9e7f451a-dbc2-429e-b17e-d2a116f0009f)
+![Dashboard](https://github.com/user-attachments/assets/a452ebce-84ff-46ff-a5ff-fe1f314eafc4)
+
 
 ---
 
@@ -59,7 +60,7 @@ After triggering, scroll to **Last Build Details** to monitor progress.
 - Watch for the **SUCCESS** or **FAILED** status in the build summary.
 
 
-![Monitor](https://github.com/user-attachments/assets/9e83195e-907e-4fb9-812b-1701b4be20e8)
+![Monitor](https://github.com/user-attachments/assets/101f8a0b-2c2e-4e22-8c46-c3ff4fa6eee0)
 
 
 ---
@@ -74,8 +75,7 @@ Here you can:
 - Confirm completion when all steps are green
 
 
-![Logs](https://github.com/user-attachments/assets/5d06674c-13cd-4d9e-ab45-3e16788dfd82)
-
+![Logs](https://github.com/user-attachments/assets/1ddfebd5-16ad-4639-bd8d-c13df673d1cb)
 
 ---
 
