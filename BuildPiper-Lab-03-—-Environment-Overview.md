@@ -18,7 +18,7 @@ You’ll learn how to navigate to the environment dashboard, monitor CPU & memor
   - **Associated Service**
   - **Registry details**
 
-![Overview](https://github.com/user-attachments/assets/a9f127a1-3f61-4785-8906-4054e3dba11c)
+![Overview](https://github.com/user-attachments/assets/bd3edb9a-50d5-48a4-8c5f-825e11a0f9a7)
 
 ---
 
@@ -26,6 +26,9 @@ You’ll learn how to navigate to the environment dashboard, monitor CPU & memor
 
 - In this section, locate your environment card — for example, **`dev`**.
 - Click on the **`dev`** environment to open its detailed view.
+
+![Env](https://github.com/user-attachments/assets/27109774-e98f-455a-b6e6-faa86224098b)
+
 
 ---
 
@@ -48,7 +51,7 @@ Below the charts, you’ll find:
 
 These insights help you monitor which microservices are consuming more resources.
 
-![Dashboard](https://github.com/user-attachments/assets/d98244f0-b0bc-49e3-aeb6-0923cf32cee6)
+![Dashboard](https://github.com/user-attachments/assets/5c40fe91-f265-4a4c-857a-ea25d4f823c6)
 
 ---
 
@@ -57,7 +60,7 @@ These insights help you monitor which microservices are consuming more resources
 On the top navigation bar within the environment dashboard, you’ll see:
 - **Environment Dashboard** — overall utilization & metrics  
 
-![Tabs](https://github.com/user-attachments/assets/948ee360-c822-4973-8ef9-6a0bd4b773a7)
+![Tabs](https://github.com/user-attachments/assets/e3329db1-be1a-4b5e-adc7-19dbf822f356)
 
 .
 
@@ -69,19 +72,19 @@ On the top navigation bar within the environment dashboard, you’ll see:
 
 - **Config Maps** — view environment-specific configurations  
 
-![Maps](https://github.com/user-attachments/assets/96284138-f335-479f-9611-2acca77aef6d)
+![Maps](https://github.com/user-attachments/assets/e3bfaf43-40ea-4558-82c4-2a3719cdc045)
 
 .
 
 - **Secrets** — manage credentials securely  
 
-![Secrets](https://github.com/user-attachments/assets/77e57234-4174-42df-b73e-0c3d0e13a355)
+![Secrets](https://github.com/user-attachments/assets/2c534570-053f-416a-a25c-be7959fceace)
 
 .
 
 - **Downtime Scheduler** — plan controlled downtime for maintenance  
 
-![Downtime](https://github.com/user-attachments/assets/660e95f8-5af4-4333-8b67-4fa1e1b1cd8e)
+![Downtime](https://github.com/user-attachments/assets/77dfe634-10fa-4233-9d59-dbe56c4e11ba)
 
 .
 
