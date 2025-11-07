@@ -33,21 +33,7 @@ On the **left-hand side**, you’ll see the vertical navigation bar with several
 
 ---
 
-## Step 2: View Applications Summary
-
-After clicking **Application**, you’ll reach the **Apps Summary** page.
-
-Here you can see:
-- Total number of **Applications**, **Services**, **Clusters**, and **Pipelines**.
-- A list of your existing applications (for example, `rebit-training`).
-
-🟦 **Click on your application name** (e.g., `rebit-training`) to open it.
-
-![alt](https://github.com/user-attachments/assets/15d18506-16f6-4fae-83ad-0569a55642e9)
-
----
-
-## Step 3: Open Service Overview
+## Step 2: Open Service Overview
 
 Once you’ve opened your application, look at the left sidebar again —  
 under **Application**, you’ll now see new options like:
@@ -72,7 +58,7 @@ You’ll see:
 
 ## Optional
 
-## Step 4: Access the Microservice Details Page
+## Step 3: Access the Microservice Details Page
 
 Click on the **microservice name** (e.g., `ASTRA`) to open its details page.
 
@@ -89,7 +75,7 @@ Stay in the **ENV BUILD DETAILS** tab.
 
 ## Optional
 
-## Step 5: Trigger a Build
+## Step 4: Trigger a Build
 
 On the top-right corner, locate the **⚡ Build Icon**.
 
@@ -101,7 +87,7 @@ This opens a pop-up window titled **Trigger a New Build**.
 
 ---
 
-## Step 6: Configure and Start the Build
+## Step 5: Configure and Start the Build
 
 Inside the build window, fill in these fields:
 
@@ -115,7 +101,7 @@ When ready, click **Trigger Build** to start building your microservice.
 
 ---
 
-## Step 7: Monitor the Build Progress
+## Step 6: Monitor the Build Progress
 
 Once triggered, you’ll see **Last Build Details** showing live progress.
 
@@ -134,7 +120,7 @@ The build includes these steps:
 
 ---
 
-## Step 8: View Build Logs
+## Step 7: View Build Logs
 
 After clicking the build number, you’ll see detailed build logs.
 
