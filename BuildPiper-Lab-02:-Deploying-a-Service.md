@@ -17,7 +17,7 @@ Before deploying, ensure:
 ### **Step 1: Navigate to the Deployment Dashboard**
 
 From the BuildPiper dashboard:
-> **Application → Service Overview → Your Project → Application → ENV Deployment Details**
+> **Application → Service Overview → Your Microservice → ENV Deployment Details**
 
 Here, you can view:
 - The **list of services** under the selected environment  
@@ -26,7 +26,7 @@ Here, you can view:
 
 💡 *Tip:* Hover over each icon to view what action it performs (Build, Deploy, Edit Config, etc.)
 
-![Dashboard](https://github.com/user-attachments/assets/bda36a7f-4dcb-45a4-98b5-0915d2ca0a7f)
+![Dashboard](https://github.com/user-attachments/assets/ab84aae9-6366-4f09-a847-349a1a99b995)
 
 ---
 
