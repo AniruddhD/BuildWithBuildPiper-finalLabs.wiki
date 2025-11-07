@@ -43,6 +43,8 @@ Here you can see:
 
 🟦 **Click on your application name** (e.g., `rebit-training`) to open it.
 
+![alt](https://github.com/user-attachments/assets/15d18506-16f6-4fae-83ad-0569a55642e9)
+
 ---
 
 ## Step 3: Open Service Overview
@@ -56,16 +58,19 @@ under **Application**, you’ll now see new options like:
 
 ➡️ Click **Service Overview** to display all associated microservices.
 
-![alt](https://github.com/user-attachments/assets/314b64eb-7b30-488c-bc8a-fb4623c85641)
-
 You’ll see:
 - Microservice names (e.g., `ASTRA`)  
 - Build and Deploy status  
-- Environment (e.g., `DEV`)  
+- Environment (e.g., `DEV`)
+- Build Icon on Bottom - click here for trigger build  
 
 📌 **Tip:** Click the small **arrow icon (˅)** beside the microservice to expand and check its current status.
 
+![alt](https://github.com/user-attachments/assets/7ba10145-a4ea-407e-8277-a9eade0b8324)
+
 ---
+
+## Optional
 
 ## Step 4: Access the Microservice Details Page
 
@@ -81,6 +86,8 @@ Stay in the **ENV BUILD DETAILS** tab.
 ![alt](https://github.com/user-attachments/assets/22a47447-bd9f-4899-9129-87cc533ec1b0)
 
 ---
+
+## Optional
 
 ## Step 5: Trigger a Build
 
