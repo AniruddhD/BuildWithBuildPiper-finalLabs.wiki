@@ -1,130 +1,195 @@
-## Objective
-In this lab, we’ll explore **how to monitor, debug, and analyze deployments in BuildPiper**.  
-You’ll learn to:
-- Check application **logs**
-- Analyze **deployment performance and health**
-- Use **reporting insights** to troubleshoot faster
+# BuildPiper: Debugging and Observability
 
-This ensures you have complete visibility into your application lifecycle.
+This lab focuses on monitoring and debugging deployed microservices within **BuildPiper**.  
+It walks you through viewing deployment details, pod status, container metrics, and logs to understand and resolve issues efficiently.
 
 ---
 
-## Step 1: Navigate to the Deployment Monitoring Dashboard
+## Step 1: Access the Monitoring Section
 
-1. Go to the **Manage Application** section.  
-2. Select the application you’ve deployed (for example, `team-a-frontend-app`).
-3. Navigate back to the **Monitoring Icon** in the top-right panel.
-- Here, BuildPiper provides analytics on:
-  - Deployment performance
-  - Auto-scaling behavior
-  - Resource utilization
-  - Failure events and trends
+From the **Service Overview** page, locate your deployed service (e.g., `ASTRA`) under the selected environment.
 
-![Dashboard](https://github.com/user-attachments/assets/b8c4ddd9-dbe6-4118-854d-ccdbd016e95c)
+- Each service card displays both **Build** and **Deploy Status** with their latest artifact versions.  
+- Click on the **Monitoring icon** (highlighted on the right) to open the service-level observability dashboard.
 
-> **Tip:** Use these insights to identify recurring issues or performance degradation across deployments.
-
-> **Pro Tip:** The Monitoring Dashboard gives you real-time insights into pod scheduling, container readiness, and rollout status — your one-stop observability center.
+![alt](https://github.com/user-attachments/assets/e6b82087-f3f9-43f9-aa65-5bd504e0a7e5)
 
 ---
 
-## Step 2: Analyze Deployment Status
+## Step 2: View Deployment Status
 
-- The **Deployment Status** tab shows the overall rollout summary.
-- You can view:
-  - **Pods Ready Count**
-  - **Deployment Conditions**
-  - **Replication Status**
-  - **Namespace** and **Deployment Time**
+Once inside the monitoring view, the **Deployment Status** tab opens by default.
 
-![Status](https://github.com/user-attachments/assets/e332105a-7a42-4cbe-8daf-d9b533727c89)
-
-.
-
-- The **Container Status** tab shows the overall Insights.
-- You can view:
-  - **Container Name**
-  - **Status (Running / Waiting / Terminated)**
-  - **Restart Count**
-  - **Last State Message**
-
-* When the deployment shows **Success**, it means your MS (Microservice) is up and healthy.
-
-![Container](https://github.com/user-attachments/assets/4bf281a4-01aa-46ba-99e2-005a5b59bc8c)
-
+This section provides:
+- **Deployment success indicator**  
+- **Artifact version** and **Namespace** details  
+- **Timestamp of the latest deployment**  
+- Option to **Restart Pods** or **View YAML**
 
 ---
 
-## Step 3: Inspect Pods Status
+### Deployment Insights
 
-1. Switch to the **Pods Status** tab.
-2. Here, you can view detailed pod information such as:
-   - **Pod Name**
-   - **CPU & Memory Utilization**
-   - **Pod Conditions** (Initialized, Ready, ContainersReady, PodScheduled)
-3. All conditions marked as ✅ True indicate a healthy pod.
+- The **deployment ring** visual shows how many pods are currently ready.  
+- **Auto Scaling Status** indicates whether horizontal scaling is enabled.  
+- **Conditions** table lists detailed deployment checks, including:
+  - `Available` → Deployment has minimum availability.
+  - `Progressing` → New ReplicaSet successfully created.
 
-> **Observation:** If a pod fails, check which condition is False — it usually points to configuration or image issues.
-
-![Inspect](https://github.com/user-attachments/assets/65420db5-1ef8-4019-b364-95e36d537229)
-
-
-### Pod Events
-
-The **Events** tab displays real-time Kubernetes events related to this pod.  
-- You can review:
-  - **Warning or Failure messages**
-  - **Last occurrence timestamps**
-  - **Pod condition changes**
-
-> **Tip:** This helps identify deployment-related issues such as failed image pulls or crash loops.
-
-![Events](https://github.com/user-attachments/assets/973088da-eb34-41b1-930f-8640ed35de79)
-
-
-### Pod Containers
-
-- The **Containers** tab gives you deep visibility into what’s running inside your pod:
-  - **Container ID & Image**
-  - **Start time and state**
-  - **Mounted volumes**
-  - **Environment configurations**
-
-> **Insight:** Use this to confirm your container uses the expected image version and configuration mounts are correct.
-
-![container](https://github.com/user-attachments/assets/8abaa708-29e4-436d-b825-7b9eadb3789c)
+![alt](https://github.com/user-attachments/assets/6d72485c-60f3-4694-8af8-c5e92414faca)
 
 ---
 
-## Step 4: View and Analyze Logs
+## Step 3: Check Container Status
 
-- Click on the **Logs** tab within the Pod details view.
-- This displays container logs directly from the Kubernetes layer.
-- You can use this view to:
-  - Trace errors and exceptions
-  - Monitor app startup events
-  - Validate successful configuration loads
+Below the deployment ring, review container-specific details under **Container Status**.
 
-> **Best Practice:** Always review logs after every deployment — it’s your first line of defense when debugging.
+This section confirms:
+- Total, Ready, Available, and Unavailable replicas  
+- Individual container readiness and restart count  
+- Any recorded events related to deployment activity
 
-![Logs](https://github.com/user-attachments/assets/783f48ec-d06d-4e85-908f-4905a8b0cd5c)
+![alt](https://github.com/user-attachments/assets/9e8cbdb3-371f-4962-9a06-c44e16d2aa46)
 
 ---
 
-## Step 5: Summary
+## Step 4: Inspect Pod Status
 
-By the end of this lab, you should be able to:
-- Access and interpret **deployment and pod statuses**
-- Retrieve and analyze **application logs**
-- Leverage **BuildPiper’s analytics** to make informed debugging decisions
+Switch to the **PODS STATUS** tab to view the real-time state of pods associated with the selected deployment.
 
-> “Monitor proactively, debug intelligently, and deploy confidently.” – Your future self, after mastering BuildPiper Debugging.
+Here you can view:
+- **ReplicaSet** and **Pod list**  
+- Each **Pod’s status**, creation time, and uptime  
+- **CPU** and **Memory utilization** via live Pod Matrix charts  
+- **Pod Conditions** (e.g., `Initialized`, `Ready`, `ContainersReady`, `PodScheduled`)
+
+![alt](https://github.com/user-attachments/assets/335f0bc9-92c0-4705-ae3c-63f03d0a8b18)
 
 ---
 
-## Outcome
+## Step 5: Explore Pod Details
 
-You’ve successfully:
-- Monitored deployment rollout progress  
-- Analyzed pod readiness and performance  
-- Retrieved logs for debugging and validation  
+Clicking on a pod expands its detailed view showing:
+- **Pod name**
+- **Labels** applied by Kubernetes
+- **Pod uptime and message**
+- **Condition list** with transition timestamps
+
+Use this to verify if the pod is properly initialized and scheduled on a healthy node.
+
+![alt](https://github.com/user-attachments/assets/f78a8401-f587-4240-a2d8-29eacfc1c9b8)
+
+---
+
+## Step 6: View Pod Events
+
+The **Events** section displays Kubernetes events linked to the pod lifecycle.
+
+It helps track:
+- Image pull failures  
+- Liveness/readiness probe issues  
+- Restart triggers  
+- Scheduling delays  
+
+**Use this section** to correlate timestamps between deployments and runtime issues.
+
+![alt](https://github.com/user-attachments/assets/febb2cc6-27ea-4e00-a4a6-406d3d4bb54a)
+
+---
+
+## Step 7: Inspect Containers
+
+Navigate to the **Containers** tab to see in-depth information about the running container.
+
+It includes:
+- **Container ID**  
+- **Image reference and image hash**  
+- **Mount paths and volume bindings**  
+- **Runtime state** (e.g., `running`, `terminated`)  
+- **Restart count and start timestamp**
+
+![alt](https://github.com/user-attachments/assets/97ccfc3e-3df4-4f61-b140-eee4dda2f572)
+
+---
+
+## Step 8: Review Logs for Live Debugging
+
+The **Logs** tab is the most critical part of the debugging workflow.
+
+It allows you to:
+- Stream live logs from running pods  
+- Filter by container name (if multiple containers exist)  
+- Expand the window for better readability  
+- Inspect application startup messages or runtime errors
+
+Example:
+```plaintext
+Frontend running on port 3000
+> node server.js
+> frontend@1.0.0 start
+```
+
+![alt](https://github.com/user-attachments/assets/9ed12aba-2f90-448f-8b82-69033185a4d6)
+
+---
+
+## Step 9: Common Debugging Scenarios
+
+| Issue | Possible Cause | Resolution |
+|--------|----------------|-------------|
+| **Pod in CrashLoopBackOff** | Application startup failure | Check **Logs** tab for runtime errors |
+| **Pod in Pending** | Insufficient resources or PVC issues | Check **Events** for scheduling reasons |
+| **Deployment failed** | Incorrect image tag or manifest error | Verify **image tag** and redeploy |
+| **High memory usage** | Inefficient process or memory leak | Monitor **Pod Matrix** and resource limits |
+
+📘 *Use this table to quickly diagnose common runtime issues observed during deployments.*
+
+---
+
+## Step 10: Observability Best Practices
+
+- Always correlate **deployment times** with **pod log timestamps**.  
+- Validate **ConfigMaps** and **Secrets** before redeploying.  
+- Use **Events** for quick root-cause checks.  
+- Track **CPU/Memory utilization** for optimization.  
+- For repeated crashes, inspect **container YAML** details under the **Containers** tab.
+
+---
+
+## ✅ Final Result
+
+By the end of this lab, you’ll be able to:
+- Open and analyze the **Monitoring Dashboard** in BuildPiper.  
+- View and interpret **deployment**, **pod**, and **container health**.  
+- Use **logs** to identify the root cause of failures.  
+- Validate fixes by **redeploying** and confirming pod stability.
+
+📘 You now have full visibility into your microservice runtime and can confidently troubleshoot any service deployment.
+
+---
+
+## Quick Summary
+
+| Step | Action | Description |
+|------|---------|-------------|
+| 1 | Open Monitoring | Access observability dashboard for service |
+| 2 | View Deployment Status | Check deployment health, artifact, and replica count |
+| 3 | Review Container Status | Validate readiness and restarts |
+| 4 | Inspect Pod Status | View live CPU/memory metrics |
+| 5 | Check Pod Events | Find reasons for pod restarts or failures |
+| 6 | Explore Containers | Review image details and mounts |
+| 7 | Review Logs | Debug startup and runtime issues |
+
+---
+
+## Tips for Students
+
+- **Use timestamps wisely:** Match log times with deployment events for accurate root-cause analysis.  
+- **Don’t skip Events:** It’s the first place Kubernetes records actual failures.  
+- **Compare pods:** If one pod fails while others work, it’s likely an app-level bug.  
+- **Monitor CPU/Memory trends:** Helps you spot bottlenecks early.  
+- **Re-deploy smartly:** Always confirm ConfigMap/Secret alignment before triggering another deployment.
+
+---
+
+**Author:** BuildPiper Training Team
