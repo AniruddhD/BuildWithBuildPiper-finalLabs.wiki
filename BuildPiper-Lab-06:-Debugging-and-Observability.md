@@ -1,5 +1,3 @@
-# BuildPiper: Debugging and Observability
-
 This lab focuses on monitoring and debugging deployed microservices within **BuildPiper**.  
 It walks you through viewing deployment details, pod status, container metrics, and logs to understand and resolve issues efficiently.
 
