@@ -18,7 +18,7 @@ You’ll learn how to navigate to the environment dashboard, monitor CPU & memor
   - **Associated Service**
   - **Registry details**
 
-![Overview](https://github.com/user-attachments/assets/bd3edb9a-50d5-48a4-8c5f-825e11a0f9a7)
+![Overview](https://github.com/user-attachments/assets/96cac788-4f2a-4aeb-b131-40e5b3beeadb)
 
 ---
 
@@ -27,8 +27,7 @@ You’ll learn how to navigate to the environment dashboard, monitor CPU & memor
 - In this section, locate your environment card — for example, **`dev`**.
 - Click on the **`dev`** environment to open its detailed view.
 
-![Env](https://github.com/user-attachments/assets/27109774-e98f-455a-b6e6-faa86224098b)
-
+![Env](https://github.com/user-attachments/assets/e4207ce8-9d96-4673-a658-130c973271d7)
 
 ---
 
@@ -51,7 +50,7 @@ Below the charts, you’ll find:
 
 These insights help you monitor which microservices are consuming more resources.
 
-![Dashboard](https://github.com/user-attachments/assets/5c40fe91-f265-4a4c-857a-ea25d4f823c6)
+![Dashboard](https://github.com/user-attachments/assets/3c32ccda-07a8-4cf1-9cfe-3904ced7a278)
 
 ---
 
@@ -60,7 +59,7 @@ These insights help you monitor which microservices are consuming more resources
 On the top navigation bar within the environment dashboard, you’ll see:
 - **Environment Dashboard** — overall utilization & metrics  
 
-![Tabs](https://github.com/user-attachments/assets/e3329db1-be1a-4b5e-adc7-19dbf822f356)
+![Tabs](https://github.com/user-attachments/assets/495b6d8e-1899-4642-8277-774ab2c54821)
 
 .
 
