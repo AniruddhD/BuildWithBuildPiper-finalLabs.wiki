@@ -13,7 +13,7 @@ Before deploying, ensure:
 
 ## Step 1: Navigate to the Service Overview
 
-After logging into the BuildPiper Dashboard, go to the **left-hand side menu** and click on:
+After successful login to Buildpiper User land to User dashoard of BuildPiper Dashboard, On User dashboard at the **left-hand side menu** click on:
 
 **Application → Service Overview**
 
