@@ -33,7 +33,7 @@ The card displays:
 - **Deploy Status** (latest deployment result)
 - **Environment** (e.g., DEV)
 
-➡️ Once identified, look at the **bottom right corner** of the microservice card — you’ll see several icons.
+➡️ Once identified, go to the **bottom right corner** of the microservice card — you’ll see several icons.
 
 📌 **Click on the “Deploy” icon** (📤) to trigger the deployment.
 
@@ -52,11 +52,11 @@ In this window:
 - **Sub Env:** Indicates the sub-environment (if configured).  
 - **Tag:** Choose which image tag or version to deploy.  
 - **Provide Custom Tag:** You can also manually type a custom image tag.  
-- **Fetch tags from BP:** Keep this toggle set to **Yes** to fetch tags automatically.
+- **Fetch tags from BP:** Keep this toggle set to **Yes** to fetch tags automatically from Buildpiper database.
 
 ➡️ After reviewing, click **Trigger Deploy** to start the deployment.
 
-![alt](https://github.com/user-attachments/assets/5bede2fb-49a5-4b86-a2c7-2eb0e8db1c2e)
+<img width="1366" height="573" alt="image" src="https://github.com/user-attachments/assets/292e1d7e-495a-4975-9fd0-307c6edfd955" />
 
 ---
 
