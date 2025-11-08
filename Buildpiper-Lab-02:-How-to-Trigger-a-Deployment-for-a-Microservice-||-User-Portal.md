@@ -13,8 +13,9 @@ Before deploying, ensure:
 
 ## Step 1: Navigate to the Service Overview
 
-After successful login to Buildpiper User land to User dashoard of BuildPiper Dashboard, On User dashboard at the **left-hand side menu** click on:
+After successfully logging in to BuildPiper, the user will be redirected to the User Dashboard.
 
+From the left-hand side menu of User dashboard , navigate to:
 **Application → Service Overview**
 
 Here you’ll see all microservices under your selected application (for example, `rebit-training`).
