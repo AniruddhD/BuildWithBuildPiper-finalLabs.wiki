@@ -7,16 +7,14 @@ By the end of this session, you’ll have a service ready for both automated bui
 ## Step 1: Select Application Menu
 From the left navigation panel, select **Application** to view the list of existing applications.
 
-📸 **Screenshot Reference:**
 ![Step1](https://github.com/user-attachments/assets/1095c70b-284d-4014-862d-4f3d129471bd)
-
+![alt](https://github.com/user-attachments/assets/1095c70b-284d-4014-862d-4f3d129471bd)
 ---
 
 ## Step 2: View Application Summary
 Under **Apps Summary**, locate your application — in this example, `rebit-training`.  
 You can expand it to check detailed information such as associated services and environments.
 
-📸 **Screenshot Reference:**
 ![Step2](https://github.com/user-attachments/assets/da9fbfab-d86b-4560-9eea-8d49ee02ef56)
 
 ---
@@ -24,7 +22,6 @@ You can expand it to check detailed information such as associated services and 
 ## Step 3: Add a New Service
 Navigate to **Service Overview** and click on **+ Add Service** to create a new microservice.
 
-📸 **Screenshot Reference:**
 ![Step3](https://github.com/user-attachments/assets/5386f6e3-2604-4994-8288-3ff1257a8a75)
 
 ---
@@ -37,7 +34,6 @@ Choose the appropriate build strategy:
 
 Click **Save & Continue** to proceed.
 
-📸 **Screenshot Reference:**
 ![Step4](https://github.com/user-attachments/assets/f00c2528-6847-4194-b6d6-b66cf9bd821b)
 
 ---
@@ -46,7 +42,6 @@ Click **Save & Continue** to proceed.
 Select or create an environment (e.g., `dev`, `qa`, `prod`).  
 If needed, click **+ Add Environment** to define a new one.
 
-📸 **Screenshot Reference:**
 ![Step5](https://github.com/user-attachments/assets/d7566240-788d-4703-95c7-2ba048fefab1)
 
 ---
@@ -58,7 +53,6 @@ If needed, click **+ Add Environment** to define a new one.
 - Choose **Job Template Version** and **Job Template** (e.g., `BUILDWITHBUILDPIPER-OT-MS-V2`)
 Then click **Save & Continue**.
 
-📸 **Screenshot Reference:**
 ![Step6](https://github.com/user-attachments/assets/b15a7bce-b011-4a1e-b7a7-24a8641829ff)
 
 ---
@@ -68,7 +62,6 @@ Then click **Save & Continue**.
 ## Step 7: Configure Build
 Under the **ENV BUILD DETAILS** tab, click on **Configure Build** to define your build pipeline.
 
-📸 **Screenshot Reference:**
 ![Step7](https://github.com/user-attachments/assets/69228a72-aede-41c7-ad2e-ebdc5feb6f92)
 
 ---
@@ -82,7 +75,6 @@ Fill in the required fields:
 5. Enter **Dockerfile Path** (e.g., `backend/Dockerfile`)
 6. Click **Continue** to proceed.
 
-📸 **Screenshot Reference:**
 ![Step8](https://github.com/user-attachments/assets/fd7bd4ae-25d8-4bfe-a801-9499e13b6ea8)
 
 ---
@@ -91,7 +83,6 @@ Fill in the required fields:
 You can define any **Build Environment Variables** or choose to skip if not required.  
 Once reviewed, click **Continue**.
 
-📸 **Screenshot Reference:**
 ![Step9](https://github.com/user-attachments/assets/a9eec377-bcbf-4a8a-84f7-6f283af62d90)
 
 ---
@@ -100,7 +91,6 @@ Once reviewed, click **Continue**.
 If you have **Pre Hooks** or **Post Hooks**, configure them here.  
 Otherwise, leave them as **No** and click **Submit** to finalize the build configuration.
 
-📸 **Screenshot Reference:**
 ![Step10](https://github.com/user-attachments/assets/738fdd4f-4ab1-4dbb-88cd-c06cc46d3611)
 
 ---
@@ -109,7 +99,6 @@ Otherwise, leave them as **No** and click **Submit** to finalize the build confi
 After submission, your newly created service will display a **Stable Configuration** status.  
 Click on the **Details Icon** to open the configuration summary.
 
-📸 **Screenshot Reference:**
 ![Step11](https://github.com/user-attachments/assets/bbcce336-7ba4-4758-acf9-79a6f4b41274)
 
 ---
@@ -118,7 +107,6 @@ Click on the **Details Icon** to open the configuration summary.
 Click on the **Build Icon** to start the build process for your microservice.  
 This triggers the CI pipeline and initiates the Docker image build process.
 
-📸 **Screenshot Reference:**
 ![Step12](https://github.com/user-attachments/assets/b4d6133a-d445-48b7-ae6a-3bf32fe01479)
 
 ---
