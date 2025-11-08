@@ -1,148 +1,303 @@
 ## 🎯 Objective
-In this lab, you will learn how to configure both the **Build (CI)** and **Deploy (CD)** processes for a service in BuildPiper.  
-You’ll explore how to set up build configurations, trigger builds, define deployment parameters, and finally deploy the service successfully.
+This lab provides an end-to-end walkthrough of how to **create a microservice**, **configure its Build setup (CI)**, and **define the Deployment pipeline (CD)** within **BuildPiper**.  
+By the end of this session, you’ll have a service ready for both automated building and seamless deployment.
 
 ---
 
-## ⚙️ Step 1: Navigate to Your Application
-![Step 1](../images/3b96cf93-6772-40dc-a148-1ef987cca8cc.png)
+# 🧱 Part 1: Build Configuration (CI)
 
 ---
 
-## ⚙️ Step 2: Open Service Overview
-Click on your application name to view the detailed configuration screen.  
-![Step 2](../images/073aeb22-d7ed-4ef7-bed0-27b8d5caa801.png)
+## Step 1: Navigate to Your Application
+
+After logging into BuildPiper, go to the **left-hand side menu** and click on **Application**.  
+You’ll see all the available applications listed under your account.
+
+📸 *Screenshot Reference: Application Menu – Overview of all applications*
 
 ---
 
-## ⚙️ Step 3: View Environment Build Details
-Select **ENV BUILD DETAILS** → Click the **eye icon** for detailed build configuration.  
-![Step 3](../images/2e9b0428-7724-45c7-9a48-48a8bcce861c.png)
+## Step 2: Open Service Overview
+
+Select your target application (for example, `rebit-training`) to view its **Service Overview**.  
+This section lists all microservices currently attached to that application.  
+Click on **Service Overview** to continue.
+
+📸 *Screenshot Reference: Application Detail Screen*
 
 ---
 
-## ⚙️ Step 4: Trigger the Build
-Click the **build icon** (⚡) to initiate your build process.  
-![Step 4](../images/be6732f7-c7c1-48fc-8100-c8cab0b133ce.png)
+## Step 3: Add or Select a Service
+
+If you’re creating a new service, click **+ Add Service** and fill out required details such as **Service Name** and **Build Type**.  
+Otherwise, select an existing service (like `backend-app`) and continue with configuration.
+
+📸 *Screenshot Reference: Service Creation Screen*
 
 ---
 
-## ⚙️ Step 5: Build Configuration Details
-Check repository details, branch info, and Docker image path before triggering the build.  
-![Step 5](../images/cf26985d-d6cc-4188-88af-8126dbbdef9c.png)
+## Step 4: Access Build Configuration
+
+Once the service is visible in the list, click on it.  
+You’ll be taken to the **ENV BUILD DETAILS** tab, which holds all configuration options related to your build setup.
+
+Here, you can:
+- Connect your **repository**
+- Specify **Dockerfile** path
+- Add **Build Environment Variables**
+- Define **Hooks** if needed
+
+📸 *Screenshot Reference: Build Tab – Initial Overview*
 
 ---
 
-# 🚀 Deploy Configuration (CD)
+## Step 5: Configure Repository and Source Details
 
-## ⚙️ Step 6: Navigate to Deployment Section
-Click **ENV DEPLOY DETAILS** → Select **Continue** under *BuildPiper-UI*.  
-![Step 6](../images/f6ea8d26-46a4-45c3-ae4c-a856b22a3f3d.png)
+Click on **Configure Build**.  
+In the repository configuration window:
+1. Select your **Git Repository URL**  
+2. Click **Load Branches** and choose the appropriate branch (e.g., `main` or `develop`)  
+3. Enter **Build Context Path** – usually `.` for root or a specific directory  
+4. Define **Dockerfile Path** – e.g., `backend/Dockerfile`  
+5. Click **Continue**
 
----
+This ensures that BuildPiper knows exactly where your Dockerfile and source code reside.
 
-## ⚙️ Step 7: Define Deployment Details
-Enter the service and deployment names, choose image pull policy, and set replica count.  
-![Step 7](../images/43a5ee61-faef-41d0-9b7d-c7da53dfe557.png)
-
----
-
-## ⚙️ Step 8: Add Access Level
-Define ports and select **Is It Private** → Click **Add**.  
-![Step 8](../images/93d1e2ce-9240-4176-a3e5-495b0126a91d.png)
+📸 *Screenshot Reference: Configure Build – Git and Dockerfile Path*
 
 ---
 
-## ⚙️ Step 9: Review Access Details and Continue
-Confirm added access level → Click **Continue**.  
-![Step 9](../images/8a5be69a-2888-46c6-902f-86dcb1d5cb1a.png)
+## Step 6: Add Environment Variables (Optional)
+
+If your build requires environment variables (for versioning, credentials, etc.), define them here.  
+Each key-value pair is passed into the build container at runtime.  
+You can skip this step if your build doesn’t need any additional parameters.
+
+📸 *Screenshot Reference: Build Environment Variables Screen*
 
 ---
 
-## ⚙️ Step 10: Configure Resource Quotas
-Enter Memory and CPU requests and limits as per requirements → Continue.  
-![Step 10](../images/d718bf06-6b5d-47c5-ae75-61b5b6f20408.png)
+## Step 7: Configure Build Hooks (Optional)
+
+Hooks allow you to execute custom commands before or after the build.  
+For example:
+- **Pre-hook** → install dependencies or perform cleanup tasks  
+- **Post-hook** → push image to an external repository or trigger external automation
+
+If you don’t need hooks, simply choose **No** and click **Submit**.
+
+📸 *Screenshot Reference: Hooks Configuration Window*
 
 ---
 
-## ⚙️ Step 11: Configuration & Secrets
-Define from ConfigMap or Secrets if required, else click **Continue**.  
-![Step 11](../images/f760bd47-31c2-443a-acf0-eddb3bbf728c.png)
+## Step 8: Review Build Setup
+
+After submission, you’ll return to the main **ENV BUILD DETAILS** screen.  
+Your configuration now shows a **Stable Configuration** status, confirming that the build setup is valid.
+
+📸 *Screenshot Reference: Stable Configuration Confirmation*
 
 ---
 
-## ⚙️ Step 12: Mount Details
-Define empty directory or hostpath if required → Continue.  
-![Step 12](../images/125c056e-a185-426d-8bfc-7e60b560e127.png)
+## Step 9: Trigger a Build
+
+Click on the **Build Icon (⚡)** to start your first build.  
+A pop-up window will appear where you can:
+- Choose the **branch**
+- Optionally define a **tag name**
+- Confirm the Docker cache settings
+
+Click **Trigger Build** to start the process.
+
+📸 *Screenshot Reference: Trigger Build Window*
+
+Once initiated, BuildPiper will clone the repository, execute the build, and push the image to the defined registry.
 
 ---
 
-## ⚙️ Step 13: Environment Variables
-Add runtime variables or skip → Continue.  
-![Step 13](../images/a49b53b9-fc84-43dc-991f-bf3bd66c6d08.png)
+# 🚀 Part 2: Deployment Configuration (CD)
 
 ---
 
-## ⚙️ Step 14: Node & Service Affinity
-Set preferences for node and service affinity → Continue.  
-![Step 14](../images/bcbf89ce-787c-4b7e-b34a-cfff0e913c10.png)
+## Step 10: Access Deployment Tab
+
+After a successful build, switch to the **ENV DEPLOY DETAILS** tab.  
+This section manages how your service is deployed within the Kubernetes environment.
+
+📸 *Screenshot Reference: ENV Deploy Details – Overview Screen*
 
 ---
 
-## ⚙️ Step 15: Tolerations and Priorities
-Skip or configure tolerations and priorities → Continue.  
-![Step 15](../images/f3d2feb4-034e-4af7-abe4-8a9525ea9d75.png)
+## Step 11: Configure Deployment Details
+
+Fill in the following:
+- **Service Name**  
+- **Deployment Name**  
+- **Image Pull Policy** – choose between *Always*, *IfNotPresent*, or *Never*  
+- **Replicas Count** – defines how many pods to run concurrently  
+
+Click **Continue** once filled.
+
+📸 *Screenshot Reference: Deployment Basic Details Form*
 
 ---
 
-## ⚙️ Step 16: Liveness & Readiness
-Set rolling update strategy parameters → Continue.  
-![Step 16](../images/b0371e45-59f7-424c-91ad-5920a7bd71f5.png)
+## Step 12: Define Access Level
+
+Add port configurations for your application:
+- **Service Port**
+- **Target Port**
+- **Protocol** (TCP/UDP)
+- Mark **Is it Private?** as needed  
+
+Click **Add**, then **Continue**.
+
+📸 *Screenshot Reference: Access Level Form*
 
 ---
 
-## ⚙️ Step 17: Labels & Annotations
-Optionally define custom labels or annotations → Continue.  
-![Step 17](../images/19ac99db-84e5-4eed-89f2-b23245c24f03.png)
+## Step 13: Configure Resource Quotas
+
+Define CPU and Memory requests and limits for your pods:
+- **Request** = minimum resources allocated  
+- **Limit** = maximum allowed resources  
+
+This ensures balanced resource utilization and avoids cluster strain.
+
+📸 *Screenshot Reference: Resource Quota Form*
 
 ---
 
-## ⚙️ Step 18: Hooks
-Add pre or post deploy hooks if necessary → Submit.  
-![Step 18](../images/035b2025-7e91-45fa-b2ee-5cdfddd7d66a.png)
+## Step 14: ConfigMaps and Secrets
+
+If your application needs configuration files or credentials, attach **ConfigMaps** or **Secrets** here.  
+Otherwise, leave empty and click **Continue**.
+
+📸 *Screenshot Reference: ConfigMap & Secret Screen*
 
 ---
 
-## ⚙️ Step 19: Final Deployment
-Click the **Deploy icon** to start deployment for your configured service.  
-![Step 19](../images/cf4513a9-0141-4eeb-9b6c-17d0dde4298f.png)
+## Step 15: Mount Details (Optional)
+
+Attach volume mounts for file storage if needed.  
+You can define:
+- EmptyDir  
+- Persistent Volume Claim  
+- HostPath  
+
+📸 *Screenshot Reference: Mount Configuration Screen*
+
+---
+
+## Step 16: Environment Variables for Runtime
+
+Define environment variables required by the running container.  
+Common examples include:
+- `DB_HOST`
+- `REDIS_URL`
+- `APP_ENV=production`
+
+Click **Continue** once done.
+
+📸 *Screenshot Reference: Runtime Env Variables Screen*
+
+---
+
+## Step 17: Node and Service Affinity
+
+Set **Node Affinity** to control where pods run (specific zones, nodes, or labels).  
+This ensures high availability and strategic resource usage.
+
+📸 *Screenshot Reference: Node Affinity Settings*
+
+---
+
+## Step 18: Tolerations and Priority (Optional)
+
+Define tolerations if your service must run on nodes with taints, or adjust pod priority.  
+These are advanced Kubernetes scheduling features that ensure pods run in controlled environments.
+
+📸 *Screenshot Reference: Tolerations & Priority Configuration*
+
+---
+
+## Step 19: Liveness and Readiness Probes
+
+Configure health checks for your service:
+- **Liveness Probe** → restarts a failing container  
+- **Readiness Probe** → ensures the pod is ready to receive traffic  
+
+Set probe type (HTTP, TCP, or Command) and thresholds, then click **Continue**.
+
+📸 *Screenshot Reference: Probe Configuration Screen*
+
+---
+
+## Step 20: Labels and Annotations
+
+Add labels and annotations for grouping, versioning, or CI/CD tracking.  
+These metadata fields help identify and manage deployed resources.
+
+📸 *Screenshot Reference: Labels & Annotations Screen*
+
+---
+
+## Step 21: Hooks and Final Submission
+
+Define pre-deploy and post-deploy hooks if needed.  
+For example:
+- Pre-deploy: run DB migrations  
+- Post-deploy: clear cache or notify services  
+
+Once done, click **Submit** to save and finalize your deployment configuration.
+
+📸 *Screenshot Reference: Deployment Hook Configuration*
+
+---
+
+## Step 22: Trigger Deployment
+
+After successful configuration, click the **Deploy Icon** to start your deployment pipeline.  
+BuildPiper will:
+1. Pull the image from your registry  
+2. Apply Kubernetes manifests  
+3. Validate deployment success
+
+📸 *Screenshot Reference: Deployment Execution Window*
 
 ---
 
 ## ✅ Final Result
-You’ve now successfully configured **Build and Deploy pipelines** for your application.  
-Both CI and CD workflows are operational and ready for real-world use.
+
+By the end of this lab, you will:
+- Have a fully configured **CI Build** and **CD Deployment** setup for a microservice.  
+- Understand how to define resource limits, environment variables, and probes.  
+- Be able to build, deploy, and monitor your service from the BuildPiper UI.
+
+🎯 **Outcome:** Your service is now live, containerized, and running in a Kubernetes environment via BuildPiper.
 
 ---
 
-## ⚡ Quick Summary
+## 📘 Quick Summary
 
 | Step | Action | Description |
 |------|---------|-------------|
-| 1–5 | Build Configuration | Configure and trigger the CI pipeline |
-| 6–18 | Deployment Configuration | Define environment, resources, and policies |
-| 19 | Final Deployment | Deploy and verify your service |
+| 1–9 | Build Configuration | Connect repo, define Dockerfile, trigger build |
+| 10–21 | Deploy Configuration | Configure deployment, access, resources, probes |
+| 22 | Deployment Trigger | Deploy service and verify status |
 
 ---
 
 ## 💡 Tips for Students
-- Always double-check the **Image Pull Policy** and **Replica Count**.  
-- Ensure ConfigMaps and Secrets are defined before deployment.  
-- For debugging issues, view logs under the respective job execution section.  
-- Once stable, mark configuration as **In Use** to maintain version control.
+
+- Always double-check the **Dockerfile path** and **branch name** before triggering builds.  
+- Use **pre/post hooks** to automate tasks around builds and deployments.  
+- Keep **CPU/Memory limits** reasonable to prevent scheduling failures.  
+- Ensure **ConfigMaps** and **Secrets** are available before deployment.  
+- Use **labels** consistently for better resource management and monitoring.
 
 ---
 
 **Author:** BuildPiper Training Team  
-**Category:** Admin Lab Series  
-**Lab ID:** BP-01  
+**Lab Type:** Admin Configuration Lab  
+**Module:** Build & Deploy Workflow  
