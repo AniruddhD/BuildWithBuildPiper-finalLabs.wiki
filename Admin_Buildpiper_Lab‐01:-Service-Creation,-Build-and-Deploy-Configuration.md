@@ -7,15 +7,15 @@ By the end of this session, you’ll have a service ready for both automated bui
 ## Step 1: Select Application Menu
 From the left navigation panel, select **Application** to view the list of existing applications.
 
-![Step1](https://github.com/user-attachments/assets/1095c70b-284d-4014-862d-4f3d129471bd)
-![alt](https://github.com/user-attachments/assets/1095c70b-284d-4014-862d-4f3d129471bd)
+![Step1](https://github.com/user-attachments/assets/da9fbfab-d86b-4560-9eea-8d49ee02ef56)
+
 ---
 
 ## Step 2: View Application Summary
 Under **Apps Summary**, locate your application — in this example, `rebit-training`.  
 You can expand it to check detailed information such as associated services and environments.
 
-![Step2](https://github.com/user-attachments/assets/da9fbfab-d86b-4560-9eea-8d49ee02ef56)
+![Step2](https://github.com/user-attachments/assets/1095c70b-284d-4014-862d-4f3d129471bd)
 
 ---
 
