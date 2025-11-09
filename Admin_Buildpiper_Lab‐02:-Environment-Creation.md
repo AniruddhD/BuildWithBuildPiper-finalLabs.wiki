@@ -1,4 +1,4 @@
-## 🎯 Objective
+## Objective
 In this lab, you’ll learn how to **create and configure environments** (like DEV, QA, STAGING, and PROD) inside BuildPiper.  
 An environment defines where your services will be **built**, **tested**, and **deployed**, each linked to a Kubernetes cluster and namespace.
 
@@ -10,7 +10,7 @@ By the end of this lab, you’ll know how to:
 
 ---
 
-# 🧱 Step-by-Step Process
+# Step-by-Step Process
 
 ---
 
@@ -68,7 +68,7 @@ Enable or disable manual build/deploy controls:
 - **Allow Manual Deploy:** Turn ON to enable manual deployments.
 - **Enable Hyper Build:** Optional — usually left OFF unless your org uses hyper build mode.
 
-📘 *These switches let you control who can trigger pipelines directly.*
+ *These switches let you control who can trigger pipelines directly.*
 
 ---
 
@@ -77,7 +77,7 @@ Enable or disable manual build/deploy controls:
 Choose the cluster where this environment will be hosted (e.g., `prod-cluster`).  
 Next, select the **Namespace** where all deployments for this environment will live (e.g., `rebit-dev`).
 
-> ⚙️ BuildPiper uses these two fields to map environments directly to your Kubernetes infrastructure.
+>  BuildPiper uses these two fields to map environments directly to your Kubernetes infrastructure.
 
 ![step6](https://github.com/user-attachments/assets/98ffa2b3-2e48-4ded-8c3a-c6f3c51ae711)
 
@@ -142,7 +142,7 @@ You can now:
 
 ---
 
-# 📘 Quick Summary
+# Quick Summary
 
 | Step | Action | Description |
 |------|---------|-------------|
