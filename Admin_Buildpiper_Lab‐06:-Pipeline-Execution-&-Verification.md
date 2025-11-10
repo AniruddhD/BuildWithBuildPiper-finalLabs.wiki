@@ -29,7 +29,7 @@ This ensures all following configurations apply to this app.
 ## ⚙️ Step 3: Navigate to Pipeline Overview
 
 Once inside your application, navigate to:
-> **Menu → Pipeline Overview**
+> **astra-application → Pipeline Overview**
 
 This view displays all pipelines associated with the application.
 
