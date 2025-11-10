@@ -1,5 +1,5 @@
 ## 🎯 Objective
-This lab demonstrates how to configure its build setup, including repository details, environment configuration, and CI setup, and **define the Deployment pipeline (CD)** within **BuildPiper**. 
+This lab demonstrates how to configure MicroService **Build deatils (CI)** and **Deploy Details (CD)** on Buildpiper.
 
 ---
 
