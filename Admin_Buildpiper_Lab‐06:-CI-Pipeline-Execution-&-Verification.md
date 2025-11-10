@@ -88,13 +88,11 @@ In the **Stage Details** form, enter:
 | Field | Value |
 |--------|--------|
 | **Stage Name** | `Build` |
-| **Approval Required** | Yes |
-| **Select User Group** | `All` (or your assigned user group) |
-| **Send Email** | Enabled |
+| **Approval Required** | No |
 
 > **Action:** Click **Update** to save the Build stage.
 
-![Stage Details](https://github.com/user-attachments/assets/acb4d8aa-2811-43f9-bb01-2fa8373fffa2)
+![Stage Details](https://github.com/user-attachments/assets/833f4344-4605-4eb6-b6c8-50a382e2deb2)
 
 ---
 
@@ -103,7 +101,7 @@ In the **Stage Details** form, enter:
 Now that your stage is created:
 > **Action:** Click **Add New Job** under the `Build` stage to define your job.
 
-![Add Job in Build Stage](https://github.com/user-attachments/assets/2557f8f8-6448-4a42-bd6b-a47266205806)
+![Add Job in Build Stage](https://github.com/user-attachments/assets/a5ad7592-1fd7-425a-9a07-81e6a190b494)
 
 ---
 
