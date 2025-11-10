@@ -13,15 +13,13 @@ In the **Stage Details**, enter:
 | Field | Value |
 |--------|--------|
 | **Stage Name** | `Deploy` |
-| **Approval Required** | Yes |
-| **Select User Group** | `All` / `Super_Admin` |
-| **Send Email** | Enabled |
+| **Approval Required** | No |
 
 > **Action:** Click **Add** to finalize.
 
-![Add Deploy Stage](https://github.com/user-attachments/assets/3f8c8eea-8db5-4e79-944c-3c28d11414f8)
+![Add Deploy Stage](https://github.com/user-attachments/assets/dfb59444-6438-4b79-8c5a-d02f36071134)
 .
-![alt](https://github.com/user-attachments/assets/b0888acf-e758-4428-824f-e756502544a3)
+![alt](https://github.com/user-attachments/assets/0118a5d5-8ce2-4825-bf02-f4140836c7c2)
 
 ---
 
@@ -58,7 +56,7 @@ Once both `Build` and `Deploy` stages are created and configured, click on:
 
 Your pipeline is now ready for execution.
 
-![Save Workflow](https://github.com/user-attachments/assets/c2a2389c-9caa-43b4-a17a-e83d4fa5159e)
+![Save Workflow](https://github.com/user-attachments/assets/ea0c0588-aa2f-4c43-a756-94394286d77d)
 
 ---
 
