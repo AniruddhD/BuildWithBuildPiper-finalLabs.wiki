@@ -1,5 +1,5 @@
 ## 🎯 Objective
-This lab demonstrates how to create a new microservice in BuildPiper.
+This lab demonstrates how to onboard a new microservice in BuildPiper.
 
 ---
 
