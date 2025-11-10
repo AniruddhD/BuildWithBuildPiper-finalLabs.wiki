@@ -100,6 +100,8 @@ Here, you can:
 - View all job categories (Build, Deploy, Promote, Rollback, etc.)
 - Manage steps within each job visually
 
+![step6](https://github.com/user-attachments/assets/d6a3ca96-f6af-4400-aaa4-6cea29d68a91)
+
 ---
 
 ## Step 7: Explore and Rearrange Steps
