@@ -182,3 +182,9 @@ You’ve enabled parallel testing and deployment environments under one microser
 - Keep **registry names consistent** across environments to avoid image conflicts.  
 - Use **Manual Build and Deploy** until automation is verified.  
 - After QA setup, replicate the same process for **STAGING** and **PROD** environments.
+
+---
+
+**Author:** BuildPiper Training Team  
+**Lab Type:** Admin Configuration Lab  
+**Module:** Multi-Environment Setup Workflow  
