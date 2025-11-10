@@ -125,7 +125,20 @@ Fill out the job configuration as shown:
 
 ---
 
-## 🚀 Step 11: Add Deploy Stage
+## Step 11: Create a new Pipeline for Deploy
+
+On Pipeline Dashboard you'll see Add Pipeline button
+> **Action:** Click on **+ Add Pipeline** to begin creating a new pipeline for deploy
+
+![step11](https://github.com/user-attachments/assets/3793f720-dd41-4228-a35d-a13eda421315)
+.
+After creating New Pipeline (Ex. Name - Astra-cd-pipeline) You'll see Pipeline stage canvas.
+
+![alt](https://github.com/user-attachments/assets/5615cb88-778e-4f48-b64c-547ab2a35124)
+
+---
+
+## 🚀 Step 12: Add Deploy Stage
 
 Click **Add New Stage** to create a second stage for deployment.
 
@@ -134,17 +147,15 @@ In the **Stage Details**, enter:
 | Field | Value |
 |--------|--------|
 | **Stage Name** | `Deploy` |
-| **Approval Required** | Yes |
-| **Select User Group** | `All` / `Super_Admin` |
-| **Send Email** | Enabled |
+| **Approval Required** | No |
 
 > **Action:** Click **Add** to finalize.
 
-![Add Deploy Stage](https://github.com/user-attachments/assets/092fcf5b-3cfe-4e88-b85e-1c5b74aa4b7d)
+![Add Deploy Stage](https://github.com/user-attachments/assets/057ced20-7fbd-4c52-8177-28987cf6aa09)
 
 ---
 
-## ⚡ Step 12: Add Deploy Job
+## ⚡ Step 13: Add Deploy Job
 
 Under the `Deploy` stage, click **Add New Job** and configure the deployment details:
 
@@ -160,29 +171,33 @@ Under the `Deploy` stage, click **Add New Job** and configure the deployment det
 
 > **Action:** Click **Add** to save this job.
 
-![Deploy Job Type](https://github.com/user-attachments/assets/9bb4f323-540c-4b3f-9a2e-5c11c6165306)
+![Deploy Job Type](https://github.com/user-attachments/assets/3a675cee-2ed4-43c6-8ed0-d670ed968192)
 .
-![Deploy Job Configuration](https://github.com/user-attachments/assets/ca2dba3a-d5c7-4871-ba78-342be2c69a30)
+![Deploy Job Configuration](https://github.com/user-attachments/assets/fd56bb57-f275-4560-8917-803833e9f48d)
+.
+![alt](https://github.com/user-attachments/assets/c7b87e0a-3c48-4c3d-9c3b-67f41ef76828)
+.
+![alt](https://github.com/user-attachments/assets/7f2cf9dd-e7e4-4887-a368-356fc0a63329)
 
 ---
 
-## 💡 Step 13: Save the Pipeline Workflow
+## 💡 Step 14: Save the Pipeline Workflow
 
-Once both `Build` and `Deploy` stages are created and configured, click on:
+Once `Deploy` stages are created and configured, click on:
 > **Save Workflow**
 
 Your pipeline is now ready for execution.
 
-![Save Workflow](https://github.com/user-attachments/assets/69d7166b-8984-4b3f-b05b-b8fefba33e6c)
+![Save Workflow](https://github.com/user-attachments/assets/36908960-0de1-4528-80c5-8b57bb4f4abb)
 
 ---
 
-## ✅ Step 14: Pipeline Verification
+## ✅ Step 15: Pipeline Verification
 
 Return to the **Pipeline Overview** screen to see your newly created pipeline.  
 You can trigger it manually for execution and monitor each stage and job’s progress from this interface.
 
-![Pipeline Verification](https://github.com/user-attachments/assets/904b7455-06d7-47c5-afa1-adc783d902dd)
+![Pipeline Verification](https://github.com/user-attachments/assets/07ddc110-5fb5-43e6-9dfb-7def8c754c4b)
 
 ---
 
