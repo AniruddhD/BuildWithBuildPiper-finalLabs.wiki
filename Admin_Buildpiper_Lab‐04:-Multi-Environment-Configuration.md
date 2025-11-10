@@ -10,7 +10,7 @@ By the end of this session, you’ll have one service configured and build-ready
 
 ---
 
-# 🧱 Step-by-Step Process
+# Step-by-Step Process
 
 ---
 
