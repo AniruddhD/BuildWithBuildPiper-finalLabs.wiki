@@ -1,5 +1,3 @@
-# 🧩 Admin_Buildpiper_Lab-04: Multi Environment Configuration
-
 ## 🎯 Objective
 This lab walks you through configuring **multiple environments (DEV, QA, STAGING, PROD)** for a single microservice in BuildPiper.  
 You’ll learn how to:
