@@ -1,5 +1,5 @@
 ## 🎯 Objective
-In this lab, you will learn how to create, configure, and execute a CI/CD pipeline within **Buildpiper**.  
+In this lab, you will learn how to create, configure, and execute a CI pipeline within **Buildpiper**.  
 This includes application selection, pipeline setup, stage and job creation, and final workflow validation.
 
 ---
@@ -125,63 +125,7 @@ Fill out the job configuration as shown:
 
 ---
 
-## Step 11: Create a new Pipeline for Deploy
-
-On Pipeline Dashboard you'll see Add Pipeline button
-> **Action:** Click on **+ Add Pipeline** to begin creating a new pipeline for deploy
-
-![step11](https://github.com/user-attachments/assets/3793f720-dd41-4228-a35d-a13eda421315)
-.
-After creating New Pipeline (Ex. Name - Astra-cd-pipeline) You'll see Pipeline stage canvas.
-
-![alt](https://github.com/user-attachments/assets/5615cb88-778e-4f48-b64c-547ab2a35124)
-
----
-
-## 🚀 Step 12: Add Deploy Stage
-
-Click **Add New Stage** to create a second stage for deployment.
-
-In the **Stage Details**, enter:
-
-| Field | Value |
-|--------|--------|
-| **Stage Name** | `Deploy` |
-| **Approval Required** | No |
-
-> **Action:** Click **Add** to finalize.
-
-![Add Deploy Stage](https://github.com/user-attachments/assets/057ced20-7fbd-4c52-8177-28987cf6aa09)
-
----
-
-## ⚡ Step 13: Add Deploy Job
-
-Under the `Deploy` stage, click **Add New Job** and configure the deployment details:
-
-| Field | Description | Example |
-|--------|--------------|----------|
-| **Job Type** | Type of job | `Deploy` |
-| **To Environment** | Target deployment environment | `atra-dev` |
-| **Services** | Select services | `frontend-app` |
-| **Artifact Source** | Specify source | `Generated` |
-| **Deployment Strategy** | Choose rollout method | `Rolling` |
-| **Validate Deployment Success** | Enable | ✅ Yes |
-| **Terminate on Failure** | Enable | ✅ Yes |
-
-> **Action:** Click **Add** to save this job.
-
-![Deploy Job Type](https://github.com/user-attachments/assets/3a675cee-2ed4-43c6-8ed0-d670ed968192)
-.
-![Deploy Job Configuration](https://github.com/user-attachments/assets/fd56bb57-f275-4560-8917-803833e9f48d)
-.
-![alt](https://github.com/user-attachments/assets/c7b87e0a-3c48-4c3d-9c3b-67f41ef76828)
-.
-![alt](https://github.com/user-attachments/assets/7f2cf9dd-e7e4-4887-a368-356fc0a63329)
-
----
-
-## 💡 Step 14: Save the Pipeline Workflow
+## 💡 Step 11: Save the Pipeline Workflow
 
 Once `Deploy` stages are created and configured, click on:
 > **Save Workflow**
@@ -192,7 +136,7 @@ Your pipeline is now ready for execution.
 
 ---
 
-## ✅ Step 15: Pipeline Verification
+## ✅ Step 12: Pipeline Verification
 
 Return to the **Pipeline Overview** screen to see your newly created pipeline.  
 You can trigger it manually for execution and monitor each stage and job’s progress from this interface.
@@ -205,10 +149,10 @@ You can trigger it manually for execution and monitor each stage and job’s pro
 
 You have successfully:
 1. Selected an application and created a new pipeline.  
-2. Configured **Build** and **Deploy** stages with job definitions.  
+2. Configured **Build** stages with job definitions.  
 3. Saved and verified the pipeline workflow.
 
-Your CI/CD pipeline is now ready for execution and future automation enhancements.
+Your CI pipeline is now ready for execution and future automation enhancements.
 
 ---
 
