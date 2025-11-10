@@ -2,7 +2,7 @@
 This lab demonstrates how to create a new pipeline on BuildPiper.
 
 ---
-## Step 1: CLick on Application Menu button
+## Step 1: Click on Application Menu button
 
 From the left navigation panel, Click **Application** to view the list of existing applications.
 
