@@ -53,7 +53,7 @@ Click on the **Details Icon** to open the configuration summary.
 Click on the **Build Icon** to start the build process for your microservice.  
 This triggers the CI pipeline and initiates the Docker image build process.
 
-![Step12](https://github.com/user-attachments/assets/b4d6133a-d445-48b7-ae6a-3bf32fe01479)
+![Step12](https://github.com/user-attachments/assets/f22ef8dd-f2ce-4fe1-b0b6-acfc174e3bcb)
 
 ---
 
