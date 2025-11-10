@@ -63,10 +63,11 @@ Your pipeline is now ready for execution.
 ---
 
 ## ✅ Step 4: Pipeline Verification
-![Pipeline Verification](IMAGE_15)
 
 Return to the **Pipeline Overview** screen to see your newly created pipeline.  
 You can trigger it manually for execution and monitor each stage and job’s progress from this interface.
+
+![Pipeline Verification](https://github.com/user-attachments/assets/59ee96ac-dfd0-4bb3-9cbb-dfa806a76153)
 
 ---
 
