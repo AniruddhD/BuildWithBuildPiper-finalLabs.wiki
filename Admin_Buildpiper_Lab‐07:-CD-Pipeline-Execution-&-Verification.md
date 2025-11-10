@@ -5,7 +5,6 @@ This includes application selection, pipeline setup, stage and job creation, and
 ---
 
 ## 🚀 Step 1: Add Deploy Stage
-![Add Deploy Stage](IMAGE_11)
 
 Click **Add New Stage** to create a second stage for deployment.
 
@@ -20,11 +19,13 @@ In the **Stage Details**, enter:
 
 > **Action:** Click **Add** to finalize.
 
+![Add Deploy Stage](https://github.com/user-attachments/assets/3f8c8eea-8db5-4e79-944c-3c28d11414f8)
+.
+![alt](https://github.com/user-attachments/assets/b0888acf-e758-4428-824f-e756502544a3)
+
 ---
 
 ## ⚡ Step 2: Add Deploy Job
-![Deploy Job Type](IMAGE_12)
-![Deploy Job Configuration](IMAGE_13)
 
 Under the `Deploy` stage, click **Add New Job** and configure the deployment details:
 
@@ -40,15 +41,24 @@ Under the `Deploy` stage, click **Add New Job** and configure the deployment det
 
 > **Action:** Click **Add** to save this job.
 
+![Deploy Job Type](https://github.com/user-attachments/assets/916ff2cd-20b8-4697-ab2b-1f4ebb75e28c)
+.
+![Deploy Job Configuration](https://github.com/user-attachments/assets/3fd674d8-fd7c-474d-842d-1b066cec2135)
+.
+![alt](https://github.com/user-attachments/assets/9559cff4-4457-4d13-89a8-368d8a4f8d38)
+.
+![alt](https://github.com/user-attachments/assets/801dd634-6368-416e-a85f-c5fb7ffd9891)
+
 ---
 
 ## 💡 Step 3: Save the Pipeline Workflow
-![Save Workflow](IMAGE_14)
 
 Once both `Build` and `Deploy` stages are created and configured, click on:
 > **Save Workflow**
 
 Your pipeline is now ready for execution.
+
+![Save Workflow](https://github.com/user-attachments/assets/c2a2389c-9caa-43b4-a17a-e83d4fa5159e)
 
 ---
 
