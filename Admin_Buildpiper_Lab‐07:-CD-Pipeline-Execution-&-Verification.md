@@ -39,7 +39,7 @@ Under the `Deploy` stage, click **Add New Job** and configure the deployment det
 
 > **Action:** Click **Add** to save this job.
 
-![Deploy Job Type](https://github.com/user-attachments/assets/916ff2cd-20b8-4697-ab2b-1f4ebb75e28c)
+![Deploy Job Type](https://github.com/user-attachments/assets/e04f4f9f-716b-4a9d-b916-3af9e854b23b)
 .
 ![Deploy Job Configuration](https://github.com/user-attachments/assets/3fd674d8-fd7c-474d-842d-1b066cec2135)
 .
