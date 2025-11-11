@@ -31,8 +31,6 @@ This view provides complete deployment information for the selected environment 
 > Here you’ll find the **HPA Configuration** section that controls pod scaling.
 
 ![alt](https://github.com/user-attachments/assets/d39c298e-f7a5-4f4d-922a-6e3c513d9752)
-.
-![alt](https://github.com/user-attachments/assets/69b10267-5504-4673-94e7-b3759f62547d)
 
 ---
 
