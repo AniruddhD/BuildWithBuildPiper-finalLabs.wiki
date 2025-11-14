@@ -56,12 +56,19 @@ Then click **Save & Continue**.
 
 ---
 
+## Step 7: Varify your work
+- here you will see newly created service
+
+![alt](https://github.com/user-attachments/assets/b7e866e9-de92-482a-8868-05004129fe0e)
+
+---
+
 ## 📘 Quick Summary
 
 | Step | Action | Description |
 |------|---------|-------------|
 | 1-6 | Service Configuration | create service, select environment, registry |
-
+| 7 | Varify your work |
 ---
 
 ## 💡 Tips for Students
