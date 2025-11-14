@@ -24,14 +24,14 @@ Each pipeline shows:
 
 First click Expand arrow view details.
 
+![alt](https://github.com/user-attachments/assets/6bd1a8f4-d88c-43c1-b292-b4f24303f84d)
+
 You can:
 - Click **Trigger** to start a manual run. 
 - See Pipeline Status (Success/Failed/Abort).
 - See Pipeline Stages. 
 - Click **View History** to check past executions.
 
-![alt](https://github.com/user-attachments/assets/6bd1a8f4-d88c-43c1-b292-b4f24303f84d)
-.
 ![alt](https://github.com/user-attachments/assets/8dc73092-c782-47a6-b414-4e3288f369c1)
 .
 ![alt](https://github.com/user-attachments/assets/9c1d11b6-5c62-4151-a99f-1dbff5a4c79d)
@@ -41,6 +41,9 @@ You can:
 ## Step 3: Inspect a Specific Pipeline
 
 Select any pipeline (e.g., `KANTARA-Pipeline`) for a detailed view.  
+
+![alt](https://github.com/user-attachments/assets/5f5108a5-f1a8-4f26-a505-71729acc6b8c)
+
 The pipeline visualization shows:
 - Connected **Stages** such as:
   - `Dev-Build`
@@ -49,25 +52,13 @@ The pipeline visualization shows:
   - `QA-Deploy`
 - Each stage displays the **number of jobs**, their **duration**, and the **status icon**.
 
-![alt](https://github.com/user-attachments/assets/cd1f77a8-b08a-445a-af98-c982ae6735e8)
+![alt](https://github.com/user-attachments/assets/88e27aca-8e8d-4435-b0e0-af769c63ba25)
 
 ---
 
-## Step 4: Analyze Stage Details
-
-Each stage box includes:
-- **Stage Name** and **Type (Build/Deploy/Promote)**  
-- **Duration of Execution**  
-- **Environment** (e.g., dev → qa)  
-- **Status Indicator ✅ for Success or ❌ for Failure**
-
-Hovering on a stage gives you a summary of completion time and job count.
+## Step 4: View Logs for Each Stage
 
 ![alt](https://github.com/user-attachments/assets/6a28fe34-9ca9-4234-9bc3-576f0cba1350)
-
----
-
-## Step 5: View Logs for Each Stage
 
 To debug or verify the output:
 - Click **View Logs** on any stage (e.g., `Dev-Build`).  
@@ -87,7 +78,7 @@ Logs show task initiation, completion, and runtime info such as:
 
 ---
 
-## Step 6: Understand Status Indicators
+## Step 5: Understand Status Indicators
 
 BuildPiper uses color-coded indicators to represent the current state of each pipeline stage.
 
@@ -101,7 +92,7 @@ These statuses provide an instant understanding of the overall **pipeline health
 
 ---
 
-## Step 7: Verify Execution Summary
+## Step 6: Verify Execution Summary
 
 At the top of every pipeline’s detailed view, you’ll find the **Execution Summary**, which includes:
 
@@ -112,7 +103,7 @@ At the top of every pipeline’s detailed view, you’ll find the **Execution Su
 
 This section provides a concise **CI/CD overview** for tracking and auditing pipeline performance.
 
-![alt](https://github.com/user-attachments/assets/6435a085-c7f8-41c9-ac84-6539e152469f)
+![alt](https://github.com/user-attachments/assets/a462ad5a-0bf5-4bf3-b350-1cefc26ae998)
 
 ---
 
@@ -135,10 +126,9 @@ By the end of this lab, you’ll be able to:
 | 1 | Open Pipeline Overview | Access list of all pipelines |
 | 2 | Review Pipeline Cards | View names, stages, and statuses |
 | 3 | Inspect Pipeline | Open detailed visual representation |
-| 4 | Analyze Stages | Understand step duration and results |
-| 5 | View Logs | Inspect build/deploy logs for debugging |
-| 6 | Understand Status Indicators | Identify success, failure, or approval requirements |
-| 7 | Verify Execution Summary | Check overall health and execution metadata |
+| 4 | View Logs | Inspect build/deploy logs for debugging |
+| 5 | Understand Status Indicators | Identify success, failure, or approval requirements |
+| 6 | Verify Execution Summary | Check overall health and execution metadata |
 
 ---
 
