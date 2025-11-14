@@ -11,31 +11,30 @@ From the left-hand menu, navigate to:
 
 Here you’ll see a list of all pipelines configured for your selected application (`rebit-training`).
 
-Each pipeline card shows:
+Each pipeline shows:
 - **Pipeline Name**
-- **Associated Environment**
-- **Pipeline Stages and Jobs**
 - **Current Status (SUCCESS / APPROVAL REQUIRED / FAILED)**
 - **Trigger Options**
 
-![alt](https://github.com/user-attachments/assets/fdfbfce2-212d-40ab-aa95-7fb0562f35ef)
+![alt](https://github.com/user-attachments/assets/b3d4d593-7f3d-46d1-bdc1-d7dc92633adc)
 
 ---
 
-## Step 2: Review the Pipeline Cards
+## Step 2: Review the Pipeline
 
-Each card represents a complete CI/CD pipeline for a microservice.  
-Examples:
-- `BUILDYODHA-Pipeline`
-- `DEVOPSASTRA-Pipeline`
-- `KANTARA-Pipeline`
+First click Expand arrow view details.
 
 You can:
-- Click **Trigger** to start a manual run.  
-- Click the **Expand Arrow** to view details.  
+- Click **Trigger** to start a manual run. 
+- See Pipeline Status (Success/Failed/Abort).
+- See Pipeline Stages. 
 - Click **View History** to check past executions.
 
-![alt](https://github.com/user-attachments/assets/b5cce2f2-6005-4c8d-8225-11ead30d12f5)
+![alt](https://github.com/user-attachments/assets/6bd1a8f4-d88c-43c1-b292-b4f24303f84d)
+.
+![alt](https://github.com/user-attachments/assets/8dc73092-c782-47a6-b414-4e3288f369c1)
+.
+![alt](https://github.com/user-attachments/assets/9c1d11b6-5c62-4151-a99f-1dbff5a4c79d)
 
 ---
 
