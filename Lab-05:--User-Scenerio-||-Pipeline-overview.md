@@ -12,7 +12,7 @@ Pipelines provide an end-to-end visual of your CI/CD flow — from code build to
 
 * Here you’ll see a list of all pipelines configured for your selected application (`rebit-training`).
 
- <img width="1366" height="574" alt="image" src="https://github.com/user-attachments/assets/54c52cc1-c8cf-4b39-8451-f3839d5f4578" />
+<img width="1366" height="577" alt="image" src="https://github.com/user-attachments/assets/165c5f76-4a22-44ca-8dc5-c7ddd3511133" />
 
 ---
 
