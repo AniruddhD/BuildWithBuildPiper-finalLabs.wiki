@@ -42,7 +42,7 @@ under **Application**, you’ll now see new options like:
 - Pipeline Overview  
 - Environment Overview  
 
-➡️ Click **Service Overview** to display all associated microservices.
+➡️ Click **Service Overview** to display all microservices associated with the application.
 
 You’ll see:
 - Microservice names (e.g., `ASTRA`)  
@@ -50,7 +50,7 @@ You’ll see:
 - Environment (e.g., `DEV`)
 - Build Icon on Bottom - click here for trigger build  
 
-📌 **Tip:** Click the small **arrow icon (˅)** beside the microservice to expand and check its current status.
+📌 **Tip:** Click the small **arrow icon (˅)** beside your team microservice name i.e. <team-name> to expand and check its current status.
 
 ![alt](https://github.com/user-attachments/assets/7ba10145-a4ea-407e-8277-a9eade0b8324)
 
@@ -60,7 +60,7 @@ You’ll see:
 
 ## Step 3: Access the Microservice Details Page
 
-Click on the **microservice name** (e.g., `ASTRA`) to open its details page.
+Click on your team  **microservice name i.e. <team-name>** (e.g., `ASTRA`) to open its details page.
 
 You’ll find three tabs:
 - **ENV BUILD DETAILS** – Configuration and build options  
