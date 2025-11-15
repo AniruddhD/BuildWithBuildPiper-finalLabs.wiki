@@ -43,7 +43,7 @@ Click on expand arrow of your team Pipeline named as  **teamName-pipeline** like
 .
 ---
 
-## Step 3: Trigger a Pipeline:
+## Step 2: Trigger a Pipeline:
 
 * Click on **Trigger** button of your respective team pipeline to start execution of pipeline 
 
@@ -53,10 +53,9 @@ Click on expand arrow of your team Pipeline named as  **teamName-pipeline** like
 
 <img width="1366" height="588" alt="image" src="https://github.com/user-attachments/assets/d8da3653-fca9-4318-a08c-4825867ff6bd" />
 
-*The **Queue** status changes to **Running**, indicating that the pipeline execution has started.
+* The **Queue** status changes to **Running**, indicating that the pipeline execution has started.
 
 <img width="1366" height="585" alt="image" src="https://github.com/user-attachments/assets/58584b68-f8c4-4b07-8caa-ec28ed318936" />
-
 
 ## Step 3: View detail execution of your pipeline:
 
@@ -68,56 +67,31 @@ Click on expand arrow of your team Pipeline named as  **teamName-pipeline** like
 
 <img width="1366" height="566" alt="image" src="https://github.com/user-attachments/assets/b20baa18-8fec-49b5-a1d1-6b1ee109447a" />
 
-* Click on expand to check the all stages performed in Your job:
+* Click on expand to check the all stages performed in your job:
 
 <img width="1366" height="568" alt="image" src="https://github.com/user-attachments/assets/06a4914e-4372-4aed-a1cd-adfc271392d4" />
 
-
-The pipeline visualization shows:
-- Connected **Stages** such as:
-  - `Dev-Build`
-  - `Dev-Deploy`
-  - `Dev-QA-Promote`
-  - `QA-Deploy`
-- Each stage displays the **number of jobs**, their **duration**, and the **status icon**.
-
-![alt](https://github.com/user-attachments/assets/88e27aca-8e8d-4435-b0e0-af769c63ba25)
+<img width="1365" height="579" alt="image" src="https://github.com/user-attachments/assets/b5a0106f-4f9e-4a75-9e7b-9fb89a4929a1" />
 
 ---
 
 ## Step 4: View Logs for Each Stage
 
-![alt](https://github.com/user-attachments/assets/6a28fe34-9ca9-4234-9bc3-576f0cba1350)
+* Click on page icon to see the detailed log of each task
 
-To debug or verify the output:
-- Click **View Logs** on any stage (e.g., `Dev-Build`).  
-- The log viewer opens a split screen:
-  - Left pane → Execution Events timeline  
-  - Right pane → Live Stage Logs with timestamps  
-
-Logs show task initiation, completion, and runtime info such as:
-
-```plaintext
-[2025-11-07 17:34:01,589][INFO]: [Loading stage of order 1]
-[2025-11-07 17:34:02,122][INFO]: [Stage Dev-Build execution started]
-[2025-11-07 17:36:07,329][INFO]: [Stage Dev-Build Execution Completed]
-```
-
-![alt](https://github.com/user-attachments/assets/9b32e7b1-f879-4390-88b5-1e790bc02252)
+<img width="1366" height="576" alt="image" src="https://github.com/user-attachments/assets/c452fb95-fdd9-4a06-8925-10f3925b7aae" />
 
 ---
 
-## Step 5: Understand Status Indicators
+In next tab Logs page will open where we can check logs of each page
 
-BuildPiper uses color-coded indicators to represent the current state of each pipeline stage.
+<img width="1366" height="558" alt="image" src="https://github.com/user-attachments/assets/2b7712c0-665c-4427-a5ea-f4412b165858" />
 
-| Status | Color | Description |
-|---------|--------|-------------|
-| **SUCCESS** | 🟩 Green | Stage completed successfully |
-| **APPROVAL REQUIRED** | 🟪 Purple | Stage awaits manual approval |
-| **FAILED** | 🟥 Red | Stage or task error, logs available for review |
+---
 
-These statuses provide an instant understanding of the overall **pipeline health** and help identify where intervention might be needed.
+## Step 5: After execution of each stage the pipeline will be succssful as shown below.
+
+<img width="1366" height="577" alt="image" src="https://github.com/user-attachments/assets/7e11c28c-78f8-4e6f-83f9-bb8448eecdc4" />
 
 ---
 
@@ -154,10 +128,11 @@ By the end of this lab, you’ll be able to:
 |------|---------|-------------|
 | 1 | Open Pipeline Overview | Access list of all pipelines |
 | 2 | Review Pipeline Cards | View names, stages, and statuses |
-| 3 | Inspect Pipeline | Open detailed visual representation |
-| 4 | View Logs | Inspect build/deploy logs for debugging |
-| 5 | Understand Status Indicators | Identify success, failure, or approval requirements |
-| 6 | Verify Execution Summary | Check overall health and execution metadata |
+| 3 | Trigger Pipeline  |
+| 4 | Inspect Pipeline | Open detailed visual representation |
+| 5 | View Logs | Inspect build/deploy logs for debugging |
+| 6 | Understand Status Indicators | Identify success, failure, or approval requirements |
+| 7 | Verify Execution Summary | Check overall health and execution metadata |
 
 ---
 
