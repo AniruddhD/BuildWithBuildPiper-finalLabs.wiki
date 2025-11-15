@@ -83,7 +83,7 @@ Click on expand arrow of your team Pipeline named as  **teamName-pipeline** like
 
 ---
 
-In next tab Logs page will open where we can check logs of each page
+* In the next tab, the Logs page opens, where you can view the logs for each task of a stage.
 
 <img width="1366" height="558" alt="image" src="https://github.com/user-attachments/assets/2b7712c0-665c-4427-a5ea-f4412b165858" />
 
@@ -92,21 +92,6 @@ In next tab Logs page will open where we can check logs of each page
 ## Step 5: After execution of each stage the pipeline will be succssful as shown below.
 
 <img width="1366" height="577" alt="image" src="https://github.com/user-attachments/assets/7e11c28c-78f8-4e6f-83f9-bb8448eecdc4" />
-
----
-
-## Step 6: Verify Execution Summary
-
-At the top of every pipeline’s detailed view, you’ll find the **Execution Summary**, which includes:
-
-- **Triggered By:** Indicates whether the pipeline was started manually or automatically.  
-- **Execution Time & Duration:** Total time taken for the complete pipeline run.  
-- **Last Run Date & Time:** Timestamp of the most recent execution.  
-- **Overall Pipeline Status:** Final state after all stages are executed (Success, Failed, or Approval Required).
-
-This section provides a concise **CI/CD overview** for tracking and auditing pipeline performance.
-
-![alt](https://github.com/user-attachments/assets/a462ad5a-0bf5-4bf3-b350-1cefc26ae998)
 
 ---
 
