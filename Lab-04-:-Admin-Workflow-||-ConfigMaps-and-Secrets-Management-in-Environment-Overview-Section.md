@@ -91,39 +91,57 @@ Typical steps include:
 
 <img width="1366" height="572" alt="image" src="https://github.com/user-attachments/assets/6a009dbc-bc92-47d4-9c2d-fe69aa3a2219" />
 
+---
+
 2. Select your backend MS names as teamName-backend-app like DevopsAstra-Backend-App
 
 <img width="1366" height="586" alt="image" src="https://github.com/user-attachments/assets/9a0c9832-be09-4447-bf14-884b373738ac" />
 
+---
 
 3. Click on Env Deploy Details 
 
 <img width="1366" height="587" alt="image" src="https://github.com/user-attachments/assets/11e8b7b8-2c86-4d4f-a4c4-3209d1b3ec7d" />
 
+---
+
 4. Click on edit button as shown below image.
 
 <img width="1366" height="575" alt="image" src="https://github.com/user-attachments/assets/82a3f08b-6a23-417c-bcac-56e1da8c0a28" />
+
+---
 
 5. Click on Env Variables as shown below image.
 
 <img width="1366" height="578" alt="image" src="https://github.com/user-attachments/assets/c36fe3eb-fcca-4f09-ad24-d5f83b751112" />
 
-6. CLick on edit icon on right hand side to add configmap
+---
+
+6. Click on edit icon on right hand side to add configmap
 
 <img width="1366" height="590" alt="image" src="https://github.com/user-attachments/assets/9401714a-7481-4b87-bffa-fceb6716f008" />
+
+---
 
 7. Click on Please select under **Define your Configmap**
 
 <img width="1366" height="581" alt="image" src="https://github.com/user-attachments/assets/abdd4db5-d1af-43f9-879a-612fc4e9085e" />
 
-8. Select your team configmap i.e teamName-configmap like deopsastra-configmap
+---
+
+8. Select your team configmap i.e **teamName-configmap** like **deopsastra-configmap**
 
 <img width="1366" height="563" alt="image" src="https://github.com/user-attachments/assets/2cbf1ea3-9591-4a5b-87b4-2694c078631e" />
 
+---
+
 9. Click on Upload file as env var and than on Continue button.
+
 <img width="1366" height="576" alt="image" src="https://github.com/user-attachments/assets/645f0f15-01cd-40f3-ae35-78074f2a6582" />
  
-10.Click 5 time on Continue button to reach Submit button and tha click on Submit button to save the changes.
+---
+
+10.Click 5 time on Continue button to reach **Submit** button and tha click on Submit button to save the changes.
 
 <img width="1366" height="579" alt="image" src="https://github.com/user-attachments/assets/d1270e3e-19a1-4f85-9904-7a3cdb82559c" />
 
@@ -135,23 +153,34 @@ Typical steps include:
 
 <img width="1365" height="579" alt="image" src="https://github.com/user-attachments/assets/84cd85f4-9005-4e89-a473-d05ad646fe09" />
 
+---
+
 2. Deployment window appears than click on Deployment icon as shown:
 
 <img width="1366" height="579" alt="image" src="https://github.com/user-attachments/assets/b21602b4-1eb2-4383-9fa6-ab480ee8be1f" />
 
+---
+
 3. Save the  **teamName.rebit.com url in /etc/hosts file in ypur VM. example **http://devopsastra.rebit.com/** 
 
-3. After successful deployment hit **http://devopsastra.rebit.com/** on your Browser. It will land you the below page:
+---
+
+4. After successful deployment hit **http://devopsastra.rebit.com/** on your Browser. It will land you the below page:
 
 <img width="1366" height="567" alt="image" src="https://github.com/user-attachments/assets/8c030f76-41d4-425b-a22b-d0647e58ffc6" />
 
 ---
 
-To check your **Configmap value** click on Devops Team button
+5. To check your **Configmap value** click on Devops Team button
 
 <img width="1366" height="579" alt="image" src="https://github.com/user-attachments/assets/cb664457-e1a1-40d8-8931-fb34087a4293" />
 
 ---
+
+It will show you a message with **your team name**
+
+<img width="1366" height="572" alt="image" src="https://github.com/user-attachments/assets/d907391d-bebe-4c0a-bb3e-3213101cb3ee" />
+
 
 ## Quick Summary
 
