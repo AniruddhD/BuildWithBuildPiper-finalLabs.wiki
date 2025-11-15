@@ -43,6 +43,11 @@ This page visualizes **resource utilization** and high-level environment health 
 
 ![alt](https://github.com/user-attachments/assets/e9933578-ab42-4a92-a009-bfdd6a2d7fbf)
 
+Scroll down to see the **Top 3 Services with Highest CPU/Memory Usage** and other details
+
+<img width="1364" height="567" alt="image" src="https://github.com/user-attachments/assets/6e47ef8e-7f4e-47bf-b476-b4361b9e618b" />
+
+
 ---
 
 ## Step 4: Check Associated Services
