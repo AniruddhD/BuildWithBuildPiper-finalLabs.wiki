@@ -1,4 +1,4 @@
-This lab helps you understand how to visualize, track, and inspect **Pipelines** in BuildPiper.  
+This lab helps you understand how to trigger, visualize, track, and inspect **Pipelines** in BuildPiper.  
 You’ll explore how each stage executes, how to view logs, and how to verify that builds and deployments complete successfully.  
 Pipelines provide an end-to-end visual of your CI/CD flow — from code build to environment deployment.
 
@@ -6,12 +6,17 @@ Pipelines provide an end-to-end visual of your CI/CD flow — from code build to
 
 ## Step 1: Access the Pipeline Overview
 
-From the left-hand menu, navigate to:  
-**Application → Pipeline Overview**
+* After successfully logging in to the BuildPiper **User Dashboard**:
 
-Here you’ll see a list of all pipelines configured for your selected application (`rebit-training`).
+* In the left-hand navigation menu, go to **Application → Pipeline Overview**.
 
-Each pipeline shows:
+* Here you’ll see a list of all pipelines configured for your selected application (`rebit-training`).
+
+ <img width="1366" height="574" alt="image" src="https://github.com/user-attachments/assets/54c52cc1-c8cf-4b39-8451-f3839d5f4578" />
+
+---
+
+## Each pipeline shows:
 - **Pipeline Name**
 - **Current Status (SUCCESS / APPROVAL REQUIRED / FAILED)**
 - **Trigger Options**
@@ -20,29 +25,53 @@ Each pipeline shows:
 
 ---
 
-## Step 2: Review the Pipeline
-
-First click Expand arrow view details.
+Click on expand arrow of your team Pipeline named as  **teamName-pipeline** like **Kanatara-pipeline** to view pipeline details.
 
 ![alt](https://github.com/user-attachments/assets/6bd1a8f4-d88c-43c1-b292-b4f24303f84d)
 
-You can:
-- Click **Trigger** to start a manual run. 
-- See Pipeline Status (Success/Failed/Abort).
-- See Pipeline Stages. 
-- Click **View History** to check past executions.
+## ON the Pipeline Card, we can:
+
+* Click on **Trigger** button to manually start a pipeline run.
+
+* View the current pipeline status (Success / Failed / Aborted).
+
+* Review all pipeline stages and their progress.
+
+* Click **View History**  button to see details of previous executions history.
 
 ![alt](https://github.com/user-attachments/assets/8dc73092-c782-47a6-b414-4e3288f369c1)
 .
-![alt](https://github.com/user-attachments/assets/9c1d11b6-5c62-4151-a99f-1dbff5a4c79d)
-
 ---
 
-## Step 3: Inspect a Specific Pipeline
+## Step 3: Trigger a Pipeline:
 
-Select any pipeline (e.g., `KANTARA-Pipeline`) for a detailed view.  
+* Click on **Trigger** button of your respective team pipeline to start execution of pipeline 
+
+<img width="1366" height="574" alt="image" src="https://github.com/user-attachments/assets/7562bfff-f36c-4c95-b078-7fc6e5530c2b" />
+
+* Click refresh icon to fecth  the latest execution of pipeline:
+
+<img width="1366" height="588" alt="image" src="https://github.com/user-attachments/assets/d8da3653-fca9-4318-a08c-4825867ff6bd" />
+
+*The **Queue** status changes to **Running**, indicating that the pipeline execution has started.
+
+<img width="1366" height="585" alt="image" src="https://github.com/user-attachments/assets/58584b68-f8c4-4b07-8caa-ec28ed318936" />
+
+
+## Step 3: View detail execution of your pipeline:
+
+* Click on  your respective team pipeline name (e.g., `KANTARA-Pipeline`) for a detailed view.  
 
 ![alt](https://github.com/user-attachments/assets/5f5108a5-f1a8-4f26-a505-71729acc6b8c)
+
+* It shows execution of each stage:
+
+<img width="1366" height="566" alt="image" src="https://github.com/user-attachments/assets/b20baa18-8fec-49b5-a1d1-6b1ee109447a" />
+
+* Click on expand to check the all stages performed in Your job:
+
+<img width="1366" height="568" alt="image" src="https://github.com/user-attachments/assets/06a4914e-4372-4aed-a1cd-adfc271392d4" />
+
 
 The pipeline visualization shows:
 - Connected **Stages** such as:
