@@ -26,14 +26,19 @@ Here you’ll see all microservices under your selected application (for example
 
 ## Step 2: Locate Your Microservice
 
-From the list of microservices, find the one you want to deploy — for example, **ASTRA**.
+From the list of microservices, locate your team MS i.e. named as **team-name** the one you want to deploy — for example, **ASTRA**.
+
+Click on (^) expand icon to open the Microservice card.
+
+<img width="1363" height="583" alt="image" src="https://github.com/user-attachments/assets/1d0f8d2b-6ffa-4304-8f31-ba2467bb992e" />
+
 
 The card displays:
 - **Build Status** (latest build result)
 - **Deploy Status** (latest deployment result)
 - **Environment** (e.g., DEV)
 
-➡️ Once identified, go to the **bottom right corner** of the microservice card — you’ll see several icons.
+➡️  Go to the **bottom right corner** of the microservice card — you’ll see several icons.
 
 📌 **Click on the “Deploy” icon** (📤) to trigger the deployment.
 
@@ -47,9 +52,7 @@ The card displays:
 After clicking the deploy icon, a pop-up window titled **“Trigger a New Deploy”** will appear.
 
 In this window:
-
-- **Environment (Env):** Confirms which environment (like `DEV`) you’re deploying to.  
-- **Sub Env:** Indicates the sub-environment (if configured).  
+  
 - **Tag:** Choose which image tag or version to deploy.  
 - **Provide Custom Tag:** You can also manually type a custom image tag.  
 - **Fetch tags from BP:** Keep this toggle set to **Yes** to fetch tags automatically from Buildpiper database.
@@ -62,8 +65,15 @@ In this window:
 
 ## Step 4: Monitor Deployment Progress
 
-Once the deployment starts, you’ll see live progress in the **Last Deploys Details** section.  
+Once the deployment starts, you’ll see live progress in the **Last Deploys Details** section. 
+
+Click on refresh icon as shown in below image. 
+
 It shows the steps being executed in sequence, along with their durations and current status.
+
+<img width="1366" height="573" alt="image" src="https://github.com/user-attachments/assets/cf429f08-0eba-4aab-aa58-a1540367b02b" />
+
+<img width="1365" height="580" alt="image" src="https://github.com/user-attachments/assets/e058da30-c3c1-4cdc-8885-395a88c986e8" />
 
 The typical steps include:
 1. Pre Hooks Executing  
