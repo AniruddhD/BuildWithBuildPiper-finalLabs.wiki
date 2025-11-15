@@ -45,7 +45,7 @@ under **Application**, you’ll now see new options like:
 ➡️ Click **Service Overview** to display all microservices associated with the application.
 
 You’ll see:
-- Microservice names (e.g., `ASTRA`)  
+- Microservice names i.e **team-name** (e.g., `ASTRA`)  
 - Build and Deploy status  
 - Environment (e.g., `DEV`)
 - Build Icon on Bottom - click here for trigger build  
