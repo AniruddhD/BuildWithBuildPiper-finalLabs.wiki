@@ -50,7 +50,7 @@ You’ll see:
 - Environment (e.g., `DEV`)
 - Build Icon on Bottom - click here for trigger build  
 
-📌 **Tip:** Click the small **arrow icon (˅)** beside your team microservice name i.e. <team-name> to expand and check its current status.
+📌 **Tip:** Click the small **arrow icon (˅)** beside your team microservice name i.e. **team-name** to expand and check its current status.
 
 ![alt](https://github.com/user-attachments/assets/7ba10145-a4ea-407e-8277-a9eade0b8324)
 
@@ -60,7 +60,7 @@ You’ll see:
 
 ## Step 3: Access the Microservice Details Page
 
-Click on your team  **microservice name i.e. <team-name>** (e.g., `ASTRA`) to open its details page.
+Click on your team  **microservice name i.e. team-name** (e.g., `ASTRA`) to open its details page.
 
 You’ll find three tabs:
 - **ENV BUILD DETAILS** – Configuration and build options  
@@ -114,7 +114,7 @@ The build includes these steps:
 5. Image Cleanup Step  
 6. Post Hook  
 
-➡️ Click on **Build #<number>** (for example, `Build #`) to open the console logs.
+➡️ Click on **Build #number** (for example, `Build #`) to open the console logs.
 
 ![alt](https://github.com/user-attachments/assets/0db30ca9-70e9-47ce-90b1-69cc68c8d411)
 
